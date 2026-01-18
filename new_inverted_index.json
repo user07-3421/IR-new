@@ -1,0 +1,9451 @@
+{
+    "community": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "practice": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_11.txt",
+        "doc_12.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_9.txt"
+    ],
+    "tag": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_12.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "queue": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "career": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "k": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_3.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "right": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "interview": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_11.txt",
+        "doc_12.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "one": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "geometry": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "open": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "ternary": [
+        "doc_1.txt",
+        "doc_6.txt"
+    ],
+    "improvement": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "portal": [
+        "doc_1.txt",
+        "doc_11.txt",
+        "doc_12.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "campus": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "bitwise": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "preparation": [
+        "doc_1.txt",
+        "doc_11.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "faster": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "admission": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "smallest": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt"
+    ],
+    "two": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_8.txt"
+    ],
+    "appearing": [
+        "doc_1.txt"
+    ],
+    "u": [
+        "doc_1.txt",
+        "doc_11.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "middle": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_3.txt"
+    ],
+    "comparison": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_8.txt"
+    ],
+    "\u2018": [
+        "doc_1.txt",
+        "doc_15.txt"
+    ],
+    "5": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "make": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "easy": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_3.txt"
+    ],
+    "difference": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "row": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt"
+    ],
+    "locate": [
+        "doc_1.txt",
+        "doc_2.txt"
+    ],
+    "recursion": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "normal": [
+        "doc_1.txt",
+        "doc_15.txt"
+    ],
+    "better": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "interpolation": [
+        "doc_1.txt"
+    ],
+    "harendrakumar123": [
+        "doc_1.txt",
+        "doc_6.txt"
+    ],
+    "medium": [
+        "doc_1.txt",
+        "doc_8.txt"
+    ],
+    "unsorted": [
+        "doc_1.txt",
+        "doc_14.txt"
+    ],
+    "median": [
+        "doc_1.txt",
+        "doc_3.txt"
+    ],
+    "develop": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_9.txt"
+    ],
+    "square": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "gfg160": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "compare": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "whether": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "fundamental": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "smaller": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_8.txt"
+    ],
+    "science": [
+        "doc_1.txt",
+        "doc_11.txt",
+        "doc_12.txt",
+        "doc_6.txt"
+    ],
+    "java": [
+        "doc_1.txt",
+        "doc_11.txt",
+        "doc_14.txt",
+        "doc_2.txt"
+    ],
+    "c": [
+        "doc_1.txt",
+        "doc_11.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_6.txt"
+    ],
+    "programming": [
+        "doc_1.txt",
+        "doc_11.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "sorting": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "\u25b2": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "mid": [
+        "doc_1.txt",
+        "doc_14.txt"
+    ],
+    "fibonacci": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_4.txt"
+    ],
+    "want": [
+        "doc_1.txt",
+        "doc_11.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "like": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "structure": [
+        "doc_1.txt",
+        "doc_11.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "otherwise": [
+        "doc_1.txt",
+        "doc_14.txt"
+    ],
+    "logic": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_8.txt"
+    ],
+    "last": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "hashing": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "v": [
+        "doc_1.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "habit": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "2025": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "zero": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_15.txt"
+    ],
+    "dynamic": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "first": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt"
+    ],
+    "used": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "computer": [
+        "doc_1.txt",
+        "doc_12.txt",
+        "doc_6.txt"
+    ],
+    "take": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_15.txt",
+        "doc_4.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "result": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_8.txt"
+    ],
+    "target": [
+        "doc_1.txt",
+        "doc_2.txt"
+    ],
+    "closest": [
+        "doc_1.txt"
+    ],
+    "min": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "specific": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "fenwick": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "introduction": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "explore": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_11.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "linear": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_2.txt"
+    ],
+    "array": [
+        "doc_1.txt",
+        "doc_12.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "must": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_11.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "greater": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt"
+    ],
+    "columnwise": [
+        "doc_1.txt"
+    ],
+    "graph": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "subarray": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt"
+    ],
+    "binary": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "upperbound": [
+        "doc_1.txt"
+    ],
+    "aptitude": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "upon": [
+        "doc_1.txt"
+    ],
+    "onesided": [
+        "doc_1.txt"
+    ],
+    "system": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_11.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "common": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_3.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "almost": [
+        "doc_1.txt",
+        "doc_2.txt"
+    ],
+    "analysis": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "puzzle": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "mainly": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_8.txt"
+    ],
+    "experience": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "basic": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "half": [
+        "doc_1.txt",
+        "doc_14.txt"
+    ],
+    "comment": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "journey": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "time": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "root": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "coding": [
+        "doc_1.txt",
+        "doc_11.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "bisect": [
+        "doc_1.txt"
+    ],
+    "decomposition": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "within": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "leading": [
+        "doc_1.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_8.txt"
+    ],
+    "ap": [
+        "doc_1.txt"
+    ],
+    "item": [
+        "doc_1.txt",
+        "doc_2.txt"
+    ],
+    "fixed": [
+        "doc_1.txt",
+        "doc_8.txt"
+    ],
+    "collection": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt"
+    ],
+    "algorithm": [
+        "doc_1.txt",
+        "doc_11.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "string": [
+        "doc_1.txt",
+        "doc_12.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "day": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_8.txt"
+    ],
+    "link": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "essential": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_15.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "word": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "app": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "limit1000": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "help": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "3": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "report": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "data": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_11.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "peak": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_3.txt"
+    ],
+    "1": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "competitive": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "pointer": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_5.txt"
+    ],
+    "pair": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_6.txt"
+    ],
+    "type": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_6.txt",
+        "doc_8.txt"
+    ],
+    "binarysearch": [
+        "doc_1.txt",
+        "doc_14.txt"
+    ],
+    "preferred": [
+        "doc_1.txt"
+    ],
+    "read": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "design": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_11.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "top": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "linked": [
+        "doc_1.txt",
+        "doc_12.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "stack": [
+        "doc_1.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_8.txt"
+    ],
+    "learning": [
+        "doc_1.txt",
+        "doc_11.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "updated": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "bitonic": [
+        "doc_1.txt"
+    ],
+    "size": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt"
+    ],
+    "either": [
+        "doc_1.txt",
+        "doc_14.txt"
+    ],
+    "meta": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_2.txt"
+    ],
+    "search": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_12.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_6.txt"
+    ],
+    "floor": [
+        "doc_1.txt"
+    ],
+    "jump": [
+        "doc_1.txt",
+        "doc_3.txt"
+    ],
+    "resource": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "rotated": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_3.txt"
+    ],
+    "kth": [
+        "doc_1.txt",
+        "doc_3.txt"
+    ],
+    "input": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_9.txt"
+    ],
+    "4": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "question": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "2": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "olog": [
+        "doc_1.txt"
+    ],
+    "segment": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "infinite": [
+        "doc_1.txt"
+    ],
+    "informed": [
+        "doc_1.txt"
+    ],
+    "contribute": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "dec": [
+        "doc_1.txt",
+        "doc_15.txt",
+        "doc_2.txt"
+    ],
+    "smallestlargest": [
+        "doc_1.txt"
+    ],
+    "sorted": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_3.txt"
+    ],
+    "sum": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt"
+    ],
+    "missing": [
+        "doc_1.txt",
+        "doc_3.txt"
+    ],
+    "sqrt": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "article": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "sign": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "exam": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "quiz": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "sentinel": [
+        "doc_1.txt"
+    ],
+    "building": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_9.txt"
+    ],
+    "left": [
+        "doc_1.txt",
+        "doc_14.txt"
+    ],
+    "list": [
+        "doc_1.txt",
+        "doc_12.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "number": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_6.txt",
+        "doc_8.txt"
+    ],
+    "point": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_6.txt"
+    ],
+    "n": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt"
+    ],
+    "20": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_2.txt"
+    ],
+    "exponential": [
+        "doc_1.txt"
+    ],
+    "collectionsbinarysearch": [
+        "doc_1.txt"
+    ],
+    "problem": [
+        "doc_1.txt",
+        "doc_11.txt",
+        "doc_12.txt",
+        "doc_13.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "29": [
+        "doc_1.txt",
+        "doc_14.txt"
+    ],
+    "suggest": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "tool": [
+        "doc_1.txt",
+        "doc_11.txt",
+        "doc_8.txt"
+    ],
+    "max": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "best": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "tutorial": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_11.txt",
+        "doc_12.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "dp": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "change": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "return": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "element": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_6.txt"
+    ],
+    "work": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "th": [
+        "doc_1.txt",
+        "doc_3.txt"
+    ],
+    "follow": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "tree": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "expertise": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "dsa": [
+        "doc_1.txt",
+        "doc_11.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "arraysbinarysearch": [
+        "doc_1.txt"
+    ],
+    "share": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "three": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "different": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_5.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "corner": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "suggestion": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "triplet": [
+        "doc_1.txt",
+        "doc_3.txt"
+    ],
+    "python": [
+        "doc_1.txt",
+        "doc_11.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "lifting": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "trie": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "greedy": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "focus": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_2.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "repeating": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_3.txt"
+    ],
+    "count": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_3.txt"
+    ],
+    "rational": [
+        "doc_1.txt"
+    ],
+    "enhance": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "frequent": [
+        "doc_1.txt",
+        "doc_3.txt"
+    ],
+    "implementation": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_6.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "going": [
+        "doc_1.txt"
+    ],
+    "largest": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt"
+    ],
+    "largestor": [
+        "doc_1.txt"
+    ],
+    "advanced": [
+        "doc_1.txt",
+        "doc_11.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt"
+    ],
+    "second": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "partition": [
+        "doc_1.txt",
+        "doc_14.txt"
+    ],
+    "hard": [
+        "doc_1.txt",
+        "doc_10.txt"
+    ],
+    "create": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "online": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_11.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "kind": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "valuable": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "based": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_5.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "lowerbound": [
+        "doc_1.txt"
+    ],
+    "searching": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "indexed": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "stream": [
+        "doc_1.txt",
+        "doc_3.txt"
+    ],
+    "platform": [
+        "doc_1.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt"
+    ],
+    "geeksforgeeks": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_11.txt",
+        "doc_12.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "technique": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "listbinarysearch": [
+        "doc_1.txt"
+    ],
+    "\u2019": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_3.txt",
+        "doc_6.txt",
+        "doc_9.txt"
+    ],
+    "learn": [
+        "doc_1.txt",
+        "doc_11.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "h": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_6.txt"
+    ],
+    "quick": [
+        "doc_1.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_6.txt"
+    ],
+    "nk": [
+        "doc_1.txt"
+    ],
+    "thank": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "15": [
+        "doc_1.txt",
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "ceiling": [
+        "doc_1.txt"
+    ],
+    "improve": [
+        "doc_1.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "hour": [
+        "doc_10.txt",
+        "doc_15.txt"
+    ],
+    "gather": [
+        "doc_10.txt"
+    ],
+    "11": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "respond": [
+        "doc_10.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "slow": [
+        "doc_10.txt"
+    ],
+    "visible": [
+        "doc_10.txt"
+    ],
+    "conflict": [
+        "doc_10.txt"
+    ],
+    "directly": [
+        "doc_10.txt"
+    ],
+    "cycle": [
+        "doc_10.txt",
+        "doc_3.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "observed": [
+        "doc_10.txt"
+    ],
+    "isoiec": [
+        "doc_10.txt"
+    ],
+    "easily": [
+        "doc_10.txt"
+    ],
+    "prioritization": [
+        "doc_10.txt"
+    ],
+    "expectation": [
+        "doc_10.txt"
+    ],
+    "industry": [
+        "doc_10.txt"
+    ],
+    "verification": [
+        "doc_10.txt"
+    ],
+    "definition": [
+        "doc_10.txt",
+        "doc_2.txt"
+    ],
+    "success": [
+        "doc_10.txt"
+    ],
+    "tested": [
+        "doc_10.txt"
+    ],
+    "guideline": [
+        "doc_10.txt",
+        "doc_9.txt"
+    ],
+    "requirement": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "unauthorized": [
+        "doc_10.txt"
+    ],
+    "focusing": [
+        "doc_10.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "well": [
+        "doc_10.txt",
+        "doc_4.txt",
+        "doc_8.txt"
+    ],
+    "complexity": [
+        "doc_10.txt",
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_7.txt"
+    ],
+    "alone": [
+        "doc_10.txt"
+    ],
+    "shape": [
+        "doc_10.txt",
+        "doc_15.txt",
+        "doc_2.txt"
+    ],
+    "let": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "aspect": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "downtime": [
+        "doc_10.txt"
+    ],
+    "feel": [
+        "doc_10.txt"
+    ],
+    "useful": [
+        "doc_10.txt",
+        "doc_2.txt",
+        "doc_8.txt"
+    ],
+    "operate": [
+        "doc_10.txt",
+        "doc_2.txt",
+        "doc_9.txt"
+    ],
+    "considered": [
+        "doc_10.txt"
+    ],
+    "requiring": [
+        "doc_10.txt"
+    ],
+    "oct": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_7.txt"
+    ],
+    "9126": [
+        "doc_10.txt"
+    ],
+    "validated": [
+        "doc_10.txt"
+    ],
+    "growth": [
+        "doc_10.txt",
+        "doc_2.txt"
+    ],
+    "find": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_6.txt"
+    ],
+    "allow": [
+        "doc_10.txt",
+        "doc_13.txt"
+    ],
+    "9": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "define": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_9.txt"
+    ],
+    "ambiguity": [
+        "doc_10.txt"
+    ],
+    "market": [
+        "doc_10.txt"
+    ],
+    "extensibility": [
+        "doc_10.txt"
+    ],
+    "order": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "shift": [
+        "doc_10.txt"
+    ],
+    "less": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "sample": [
+        "doc_10.txt"
+    ],
+    "challenge": [
+        "doc_10.txt",
+        "doc_14.txt"
+    ],
+    "perform": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_4.txt"
+    ],
+    "adapt": [
+        "doc_10.txt"
+    ],
+    "story": [
+        "doc_10.txt"
+    ],
+    "often": [
+        "doc_10.txt",
+        "doc_2.txt"
+    ],
+    "measuring": [
+        "doc_10.txt"
+    ],
+    "responsiveness": [
+        "doc_10.txt"
+    ],
+    "acceptance": [
+        "doc_10.txt"
+    ],
+    "rework": [
+        "doc_10.txt"
+    ],
+    "transaction": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "code": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_4.txt",
+        "doc_9.txt"
+    ],
+    "management": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_7.txt"
+    ],
+    "suggested": [
+        "doc_10.txt"
+    ],
+    "ensures": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "maintain": [
+        "doc_10.txt"
+    ],
+    "tradeoff": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "spec": [
+        "doc_10.txt"
+    ],
+    "realworld": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_9.txt"
+    ],
+    "accuracy": [
+        "doc_10.txt",
+        "doc_12.txt"
+    ],
+    "rad": [
+        "doc_10.txt"
+    ],
+    "handling": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_9.txt"
+    ],
+    "consult": [
+        "doc_10.txt"
+    ],
+    "measurement": [
+        "doc_10.txt"
+    ],
+    "interact": [
+        "doc_10.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "defines": [
+        "doc_10.txt"
+    ],
+    "ensure": [
+        "doc_10.txt",
+        "doc_9.txt"
+    ],
+    "larger": [
+        "doc_10.txt",
+        "doc_6.txt"
+    ],
+    "13": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "delivery": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "meet": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "built": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "functional": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "scope": [
+        "doc_10.txt"
+    ],
+    "verified": [
+        "doc_10.txt"
+    ],
+    "check": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_3.txt",
+        "doc_6.txt",
+        "doc_9.txt"
+    ],
+    "handle": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "project": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_8.txt"
+    ],
+    "benefit": [
+        "doc_10.txt",
+        "doc_2.txt",
+        "doc_9.txt"
+    ],
+    "processing": [
+        "doc_10.txt",
+        "doc_2.txt",
+        "doc_8.txt"
+    ],
+    "0": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_3.txt"
+    ],
+    "functionality": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_4.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "reliability": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "integrating": [
+        "doc_10.txt"
+    ],
+    "place": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "perspective": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "architecture": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "50": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_3.txt",
+        "doc_4.txt"
+    ],
+    "run": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_8.txt"
+    ],
+    "proper": [
+        "doc_10.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "reduces": [
+        "doc_10.txt"
+    ],
+    "line": [
+        "doc_10.txt",
+        "doc_2.txt"
+    ],
+    "precedence": [
+        "doc_10.txt"
+    ],
+    "sr": [
+        "doc_10.txt"
+    ],
+    "talk": [
+        "doc_10.txt"
+    ],
+    "crisis": [
+        "doc_10.txt"
+    ],
+    "difficult": [
+        "doc_10.txt"
+    ],
+    "grow": [
+        "doc_10.txt",
+        "doc_7.txt"
+    ],
+    "measured": [
+        "doc_10.txt",
+        "doc_4.txt",
+        "doc_8.txt"
+    ],
+    "harder": [
+        "doc_10.txt"
+    ],
+    "portability": [
+        "doc_10.txt"
+    ],
+    "balancing": [
+        "doc_10.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "availability": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "addressing": [
+        "doc_10.txt"
+    ],
+    "spiral": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_3.txt"
+    ],
+    "smoothly": [
+        "doc_10.txt"
+    ],
+    "score": [
+        "doc_10.txt"
+    ],
+    "benchmark": [
+        "doc_10.txt"
+    ],
+    "stable": [
+        "doc_10.txt"
+    ],
+    "gathering": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "\u2013": [
+        "doc_10.txt",
+        "doc_6.txt",
+        "doc_7.txt"
+    ],
+    "influence": [
+        "doc_10.txt"
+    ],
+    "captured": [
+        "doc_10.txt"
+    ],
+    "method": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "real": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt"
+    ],
+    "may": [
+        "doc_10.txt",
+        "doc_2.txt",
+        "doc_8.txt"
+    ],
+    "making": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_9.txt"
+    ],
+    "characteristic": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "generation": [
+        "doc_10.txt"
+    ],
+    "impact": [
+        "doc_10.txt"
+    ],
+    "cost": [
+        "doc_10.txt",
+        "doc_3.txt",
+        "doc_7.txt"
+    ],
+    "loc": [
+        "doc_10.txt"
+    ],
+    "understand": [
+        "doc_10.txt",
+        "doc_4.txt",
+        "doc_8.txt"
+    ],
+    "banking": [
+        "doc_10.txt"
+    ],
+    "account": [
+        "doc_10.txt"
+    ],
+    "scale": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "behavior": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "smooth": [
+        "doc_10.txt"
+    ],
+    "redesign": [
+        "doc_10.txt"
+    ],
+    "distribute": [
+        "doc_10.txt"
+    ],
+    "achieve": [
+        "doc_10.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "business": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "performance": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "efficiency": [
+        "doc_10.txt",
+        "doc_2.txt"
+    ],
+    "agile": [
+        "doc_10.txt"
+    ],
+    "effective": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "drive": [
+        "doc_10.txt"
+    ],
+    "good": [
+        "doc_10.txt",
+        "doc_15.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "refine": [
+        "doc_10.txt"
+    ],
+    "log": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "condition": [
+        "doc_10.txt",
+        "doc_14.txt"
+    ],
+    "scalability": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "8": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "rather": [
+        "doc_10.txt"
+    ],
+    "documented": [
+        "doc_10.txt"
+    ],
+    "vv": [
+        "doc_10.txt"
+    ],
+    "potentially": [
+        "doc_10.txt"
+    ],
+    "early": [
+        "doc_10.txt"
+    ],
+    "might": [
+        "doc_10.txt"
+    ],
+    "expert": [
+        "doc_10.txt"
+    ],
+    "ability": [
+        "doc_10.txt",
+        "doc_2.txt",
+        "doc_9.txt"
+    ],
+    "extended": [
+        "doc_10.txt"
+    ],
+    "incomplete": [
+        "doc_10.txt"
+    ],
+    "task": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_2.txt",
+        "doc_4.txt"
+    ],
+    "process": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "stakeholder": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "authentication": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "evolution": [
+        "doc_10.txt"
+    ],
+    "example": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_8.txt"
+    ],
+    "available": [
+        "doc_10.txt",
+        "doc_3.txt",
+        "doc_8.txt"
+    ],
+    "overall": [
+        "doc_10.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "login": [
+        "doc_10.txt"
+    ],
+    "impacting": [
+        "doc_10.txt"
+    ],
+    "configuration": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "maintainable": [
+        "doc_10.txt",
+        "doc_9.txt"
+    ],
+    "metrices": [
+        "doc_10.txt"
+    ],
+    "coupling": [
+        "doc_10.txt"
+    ],
+    "cmm": [
+        "doc_10.txt"
+    ],
+    "usability": [
+        "doc_10.txt"
+    ],
+    "format": [
+        "doc_10.txt",
+        "doc_15.txt"
+    ],
+    "audience": [
+        "doc_10.txt"
+    ],
+    "dependency": [
+        "doc_10.txt",
+        "doc_9.txt"
+    ],
+    "need": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "careful": [
+        "doc_10.txt"
+    ],
+    "unit": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_9.txt"
+    ],
+    "objective": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "fast": [
+        "doc_10.txt",
+        "doc_2.txt",
+        "doc_7.txt"
+    ],
+    "include": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "validate": [
+        "doc_10.txt",
+        "doc_3.txt"
+    ],
+    "area": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt"
+    ],
+    "vague": [
+        "doc_10.txt"
+    ],
+    "longterm": [
+        "doc_10.txt",
+        "doc_7.txt"
+    ],
+    "difficulty": [
+        "doc_10.txt",
+        "doc_12.txt"
+    ],
+    "reliable": [
+        "doc_10.txt"
+    ],
+    "complex": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_6.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "defining": [
+        "doc_10.txt"
+    ],
+    "verifying": [
+        "doc_10.txt"
+    ],
+    "trend": [
+        "doc_10.txt"
+    ],
+    "quality": [
+        "doc_10.txt",
+        "doc_9.txt"
+    ],
+    "development": [
+        "doc_10.txt",
+        "doc_11.txt",
+        "doc_13.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "waterfall": [
+        "doc_10.txt"
+    ],
+    "access": [
+        "doc_10.txt",
+        "doc_2.txt"
+    ],
+    "security": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "username": [
+        "doc_10.txt"
+    ],
+    "overlapping": [
+        "doc_10.txt"
+    ],
+    "team": [
+        "doc_10.txt",
+        "doc_9.txt"
+    ],
+    "feature": [
+        "doc_10.txt",
+        "doc_9.txt"
+    ],
+    "cocomo": [
+        "doc_10.txt"
+    ],
+    "incremental": [
+        "doc_10.txt"
+    ],
+    "brainstorm": [
+        "doc_10.txt"
+    ],
+    "approach": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "consider": [
+        "doc_10.txt"
+    ],
+    "nonfunctional": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "bottleneck": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "life": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "involves": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "measure": [
+        "doc_10.txt",
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "core": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "10": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "receive": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "food": [
+        "doc_10.txt"
+    ],
+    "menu": [
+        "doc_10.txt"
+    ],
+    "testing": [
+        "doc_10.txt",
+        "doc_7.txt"
+    ],
+    "avoids": [
+        "doc_10.txt",
+        "doc_2.txt"
+    ],
+    "integration": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "set": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_6.txt",
+        "doc_9.txt"
+    ],
+    "optimization": [
+        "doc_10.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "prevents": [
+        "doc_10.txt"
+    ],
+    "goal": [
+        "doc_10.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "illustrate": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_9.txt"
+    ],
+    "minimal": [
+        "doc_10.txt"
+    ],
+    "application": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_2.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "model": [
+        "doc_10.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "nfrs": [
+        "doc_10.txt"
+    ],
+    "workshop": [
+        "doc_10.txt"
+    ],
+    "easier": [
+        "doc_10.txt",
+        "doc_2.txt",
+        "doc_9.txt"
+    ],
+    "category": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_15.txt"
+    ],
+    "response": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "able": [
+        "doc_10.txt"
+    ],
+    "case": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "protection": [
+        "doc_10.txt"
+    ],
+    "load": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "prep": [
+        "doc_10.txt",
+        "doc_11.txt",
+        "doc_12.txt"
+    ],
+    "update": [
+        "doc_10.txt",
+        "doc_2.txt",
+        "doc_6.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "feedback": [
+        "doc_10.txt"
+    ],
+    "due": [
+        "doc_10.txt"
+    ],
+    "importance": [
+        "doc_10.txt"
+    ],
+    "50000": [
+        "doc_10.txt"
+    ],
+    "restaurant": [
+        "doc_10.txt"
+    ],
+    "evolving": [
+        "doc_10.txt"
+    ],
+    "effectively": [
+        "doc_10.txt",
+        "doc_15.txt",
+        "doc_4.txt",
+        "doc_9.txt"
+    ],
+    "non": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "session": [
+        "doc_10.txt"
+    ],
+    "engineering": [
+        "doc_10.txt",
+        "doc_11.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "action": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "occur": [
+        "doc_10.txt"
+    ],
+    "concurrent": [
+        "doc_10.txt"
+    ],
+    "18": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_2.txt"
+    ],
+    "final": [
+        "doc_10.txt",
+        "doc_2.txt"
+    ],
+    "role": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "generally": [
+        "doc_10.txt",
+        "doc_9.txt"
+    ],
+    "sdlc": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "changing": [
+        "doc_10.txt",
+        "doc_7.txt"
+    ],
+    "boehm": [
+        "doc_10.txt"
+    ],
+    "maturity": [
+        "doc_10.txt"
+    ],
+    "couple": [
+        "doc_10.txt"
+    ],
+    "halstead": [
+        "doc_10.txt"
+    ],
+    "cohesion": [
+        "doc_10.txt"
+    ],
+    "interface": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "maintenance": [
+        "doc_10.txt"
+    ],
+    "test": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_4.txt"
+    ],
+    "fix": [
+        "doc_10.txt",
+        "doc_9.txt"
+    ],
+    "operation": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_4.txt",
+        "doc_6.txt",
+        "doc_8.txt"
+    ],
+    "completed": [
+        "doc_10.txt"
+    ],
+    "represent": [
+        "doc_10.txt",
+        "doc_2.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "breach": [
+        "doc_10.txt"
+    ],
+    "ensuring": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "people": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "purpose": [
+        "doc_10.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "constraint": [
+        "doc_10.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "software": [
+        "doc_10.txt",
+        "doc_11.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "browse": [
+        "doc_10.txt"
+    ],
+    "comply": [
+        "doc_10.txt"
+    ],
+    "encrypted": [
+        "doc_10.txt"
+    ],
+    "criterion": [
+        "doc_10.txt"
+    ],
+    "enhances": [
+        "doc_10.txt"
+    ],
+    "100": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_3.txt"
+    ],
+    "outage": [
+        "doc_10.txt"
+    ],
+    "exact": [
+        "doc_10.txt"
+    ],
+    "firsttime": [
+        "doc_10.txt"
+    ],
+    "inputoutput": [
+        "doc_10.txt",
+        "doc_13.txt"
+    ],
+    "later": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_8.txt"
+    ],
+    "several": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "slas": [
+        "doc_10.txt"
+    ],
+    "risk": [
+        "doc_10.txt"
+    ],
+    "million": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "intuitive": [
+        "doc_10.txt"
+    ],
+    "debugging": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "speed": [
+        "doc_10.txt",
+        "doc_9.txt"
+    ],
+    "standard": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_9.txt"
+    ],
+    "collaboration": [
+        "doc_10.txt"
+    ],
+    "payment": [
+        "doc_10.txt"
+    ],
+    "successfully": [
+        "doc_10.txt",
+        "doc_4.txt"
+    ],
+    "tied": [
+        "doc_10.txt"
+    ],
+    "rapid": [
+        "doc_10.txt"
+    ],
+    "describe": [
+        "doc_10.txt"
+    ],
+    "divided": [
+        "doc_10.txt"
+    ],
+    "ease": [
+        "doc_10.txt"
+    ],
+    "improves": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "key": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "output": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_9.txt"
+    ],
+    "specification": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "via": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "endusers": [
+        "doc_10.txt"
+    ],
+    "documentation": [
+        "doc_10.txt"
+    ],
+    "efficient": [
+        "doc_10.txt",
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "use": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "overlooked": [
+        "doc_10.txt"
+    ],
+    "determine": [
+        "doc_10.txt",
+        "doc_15.txt"
+    ],
+    "6": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "environment": [
+        "doc_10.txt"
+    ],
+    "fp": [
+        "doc_10.txt"
+    ],
+    "product": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_8.txt"
+    ],
+    "expensive": [
+        "doc_10.txt"
+    ],
+    "answer": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_4.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "critical": [
+        "doc_10.txt",
+        "doc_9.txt"
+    ],
+    "spm": [
+        "doc_10.txt"
+    ],
+    "stability": [
+        "doc_10.txt"
+    ],
+    "balance": [
+        "doc_10.txt",
+        "doc_9.txt"
+    ],
+    "edge": [
+        "doc_10.txt",
+        "doc_2.txt"
+    ],
+    "technical": [
+        "doc_10.txt",
+        "doc_3.txt",
+        "doc_8.txt"
+    ],
+    "validation": [
+        "doc_10.txt",
+        "doc_9.txt"
+    ],
+    "attention": [
+        "doc_10.txt"
+    ],
+    "track": [
+        "doc_10.txt",
+        "doc_11.txt",
+        "doc_12.txt"
+    ],
+    "user": [
+        "doc_10.txt",
+        "doc_15.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "multiple": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "metric": [
+        "doc_10.txt",
+        "doc_8.txt"
+    ],
+    "secure": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "12": [
+        "doc_10.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "support": [
+        "doc_10.txt"
+    ],
+    "host": [
+        "doc_10.txt"
+    ],
+    "survey": [
+        "doc_10.txt"
+    ],
+    "quantify": [
+        "doc_10.txt"
+    ],
+    "attribute": [
+        "doc_10.txt"
+    ],
+    "prototyping": [
+        "doc_10.txt"
+    ],
+    "7": [
+        "doc_10.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "maintainability": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "stronger": [
+        "doc_10.txt",
+        "doc_2.txt"
+    ],
+    "password": [
+        "doc_10.txt"
+    ],
+    "capability": [
+        "doc_10.txt"
+    ],
+    "notification": [
+        "doc_10.txt"
+    ],
+    "performs": [
+        "doc_10.txt",
+        "doc_13.txt"
+    ],
+    "struggle": [
+        "doc_10.txt"
+    ],
+    "questionnaire": [
+        "doc_10.txt"
+    ],
+    "evaluation": [
+        "doc_10.txt"
+    ],
+    "cyclomatic": [
+        "doc_10.txt"
+    ],
+    "conflicting": [
+        "doc_10.txt"
+    ],
+    "failure": [
+        "doc_10.txt",
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "interested": [
+        "doc_11.txt"
+    ],
+    "47": [
+        "doc_11.txt",
+        "doc_14.txt"
+    ],
+    "program": [
+        "doc_11.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_4.txt"
+    ],
+    "advertise": [
+        "doc_11.txt"
+    ],
+    "javascript": [
+        "doc_11.txt",
+        "doc_2.txt"
+    ],
+    "working": [
+        "doc_11.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "machine": [
+        "doc_11.txt",
+        "doc_9.txt"
+    ],
+    "touch": [
+        "doc_11.txt"
+    ],
+    "101": [
+        "doc_11.txt"
+    ],
+    "ml": [
+        "doc_11.txt"
+    ],
+    "price": [
+        "doc_11.txt"
+    ],
+    "web": [
+        "doc_11.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "live": [
+        "doc_11.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "professional": [
+        "doc_11.txt",
+        "doc_8.txt"
+    ],
+    "416k": [
+        "doc_11.txt"
+    ],
+    "310k": [
+        "doc_11.txt"
+    ],
+    "planning": [
+        "doc_11.txt"
+    ],
+    "14k": [
+        "doc_11.txt"
+    ],
+    "devops": [
+        "doc_11.txt"
+    ],
+    "trending": [
+        "doc_11.txt"
+    ],
+    "linux": [
+        "doc_11.txt"
+    ],
+    "gfg": [
+        "doc_11.txt",
+        "doc_3.txt",
+        "doc_5.txt"
+    ],
+    "d": [
+        "doc_11.txt"
+    ],
+    "self": [
+        "doc_11.txt",
+        "doc_3.txt",
+        "doc_6.txt"
+    ],
+    "hello": [
+        "doc_11.txt",
+        "doc_15.txt"
+    ],
+    "master": [
+        "doc_11.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_3.txt",
+        "doc_7.txt",
+        "doc_9.txt"
+    ],
+    "385k": [
+        "doc_11.txt"
+    ],
+    "paced": [
+        "doc_11.txt"
+    ],
+    "geek": [
+        "doc_11.txt",
+        "doc_12.txt",
+        "doc_14.txt"
+    ],
+    "database": [
+        "doc_11.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "get": [
+        "doc_11.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_8.txt"
+    ],
+    "language": [
+        "doc_11.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "beginner": [
+        "doc_11.txt",
+        "doc_14.txt",
+        "doc_4.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "46": [
+        "doc_11.txt",
+        "doc_14.txt"
+    ],
+    "watch": [
+        "doc_11.txt"
+    ],
+    "49": [
+        "doc_11.txt",
+        "doc_14.txt"
+    ],
+    "ai": [
+        "doc_11.txt",
+        "doc_2.txt"
+    ],
+    "contest": [
+        "doc_11.txt"
+    ],
+    "view": [
+        "doc_11.txt",
+        "doc_12.txt",
+        "doc_8.txt"
+    ],
+    "production": [
+        "doc_11.txt"
+    ],
+    "allinone": [
+        "doc_11.txt"
+    ],
+    "subject": [
+        "doc_11.txt"
+    ],
+    "video": [
+        "doc_11.txt",
+        "doc_8.txt"
+    ],
+    "course": [
+        "doc_11.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "tech": [
+        "doc_11.txt",
+        "doc_7.txt"
+    ],
+    "35": [
+        "doc_11.txt",
+        "doc_14.txt"
+    ],
+    "34k": [
+        "doc_11.txt"
+    ],
+    "150k": [
+        "doc_11.txt"
+    ],
+    "generative": [
+        "doc_11.txt"
+    ],
+    "advertising": [
+        "doc_11.txt"
+    ],
+    "training": [
+        "doc_11.txt"
+    ],
+    "drop": [
+        "doc_11.txt"
+    ],
+    "111": [
+        "doc_12.txt"
+    ],
+    "450": [
+        "doc_12.txt"
+    ],
+    "show": [
+        "doc_12.txt",
+        "doc_15.txt",
+        "doc_9.txt"
+    ],
+    "798": [
+        "doc_12.txt"
+    ],
+    "filter": [
+        "doc_12.txt"
+    ],
+    "sort": [
+        "doc_12.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt"
+    ],
+    "company": [
+        "doc_12.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_5.txt",
+        "doc_7.txt"
+    ],
+    "sprint": [
+        "doc_12.txt"
+    ],
+    "popular": [
+        "doc_12.txt",
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_3.txt",
+        "doc_8.txt"
+    ],
+    "latest": [
+        "doc_12.txt"
+    ],
+    "clear": [
+        "doc_12.txt",
+        "doc_2.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "topic": [
+        "doc_12.txt",
+        "doc_13.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt"
+    ],
+    "submission": [
+        "doc_12.txt"
+    ],
+    "featured": [
+        "doc_12.txt"
+    ],
+    "done": [
+        "doc_13.txt",
+        "doc_8.txt"
+    ],
+    "padding": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "including": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "next": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_6.txt",
+        "doc_8.txt"
+    ],
+    "deleting": [
+        "doc_13.txt"
+    ],
+    "layout": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "perror": [
+        "doc_13.txt"
+    ],
+    "includes": [
+        "doc_13.txt",
+        "doc_8.txt"
+    ],
+    "visit": [
+        "doc_13.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "member": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_9.txt"
+    ],
+    "eof": [
+        "doc_13.txt"
+    ],
+    "various": [
+        "doc_13.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "manual": [
+        "doc_13.txt"
+    ],
+    "manually": [
+        "doc_13.txt"
+    ],
+    "linkage": [
+        "doc_13.txt"
+    ],
+    "keywords": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "generic": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_6.txt"
+    ],
+    "cover": [
+        "doc_13.txt",
+        "doc_15.txt",
+        "doc_3.txt",
+        "doc_4.txt"
+    ],
+    "robust": [
+        "doc_13.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "decision": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "parameter": [
+        "doc_13.txt",
+        "doc_14.txt"
+    ],
+    "control": [
+        "doc_13.txt",
+        "doc_15.txt"
+    ],
+    "job": [
+        "doc_13.txt",
+        "doc_3.txt",
+        "doc_8.txt"
+    ],
+    "provide": [
+        "doc_13.txt",
+        "doc_2.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "errorhandling": [
+        "doc_13.txt"
+    ],
+    "realloc": [
+        "doc_13.txt"
+    ],
+    "strerror": [
+        "doc_13.txt"
+    ],
+    "write": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_9.txt"
+    ],
+    "way": [
+        "doc_13.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "using": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_6.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "reusable": [
+        "doc_13.txt",
+        "doc_9.txt"
+    ],
+    "ritchie": [
+        "doc_13.txt",
+        "doc_14.txt"
+    ],
+    "etc": [
+        "doc_13.txt",
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_9.txt"
+    ],
+    "free": [
+        "doc_13.txt"
+    ],
+    "class": [
+        "doc_13.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "kartik": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_5.txt"
+    ],
+    "identifier": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "block": [
+        "doc_13.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "world": [
+        "doc_13.txt",
+        "doc_15.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "play": [
+        "doc_13.txt",
+        "doc_2.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "operator": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "today": [
+        "doc_13.txt"
+    ],
+    "strengthen": [
+        "doc_13.txt"
+    ],
+    "allocation": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "important": [
+        "doc_13.txt",
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "storage": [
+        "doc_13.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "function": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "loop": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "vital": [
+        "doc_13.txt"
+    ],
+    "teach": [
+        "doc_13.txt"
+    ],
+    "goto": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_3.txt"
+    ],
+    "generalpurpose": [
+        "doc_13.txt",
+        "doc_14.txt"
+    ],
+    "wide": [
+        "doc_13.txt",
+        "doc_2.txt"
+    ],
+    "us": [
+        "doc_13.txt"
+    ],
+    "cheatsheet": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "developer": [
+        "doc_13.txt",
+        "doc_3.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "union": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_6.txt"
+    ],
+    "dennis": [
+        "doc_13.txt",
+        "doc_14.txt"
+    ],
+    "miscellaneous": [
+        "doc_13.txt"
+    ],
+    "multithreading": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "store": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt"
+    ],
+    "became": [
+        "doc_13.txt"
+    ],
+    "challenging": [
+        "doc_13.txt"
+    ],
+    "leak": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "malloc": [
+        "doc_13.txt",
+        "doc_14.txt"
+    ],
+    "automatic": [
+        "doc_13.txt"
+    ],
+    "call": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_9.txt"
+    ],
+    "unlike": [
+        "doc_13.txt",
+        "doc_2.txt"
+    ],
+    "feof": [
+        "doc_13.txt"
+    ],
+    "enum": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "programmer": [
+        "doc_13.txt",
+        "doc_2.txt"
+    ],
+    "organize": [
+        "doc_13.txt",
+        "doc_6.txt"
+    ],
+    "understanding": [
+        "doc_13.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "manipulating": [
+        "doc_13.txt"
+    ],
+    "strong": [
+        "doc_13.txt",
+        "doc_9.txt"
+    ],
+    "calloc": [
+        "doc_13.txt"
+    ],
+    "avoid": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "developed": [
+        "doc_13.txt",
+        "doc_14.txt"
+    ],
+    "modular": [
+        "doc_13.txt",
+        "doc_9.txt"
+    ],
+    "primitive": [
+        "doc_13.txt"
+    ],
+    "avoiding": [
+        "doc_13.txt"
+    ],
+    "fromto": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "operating": [
+        "doc_13.txt",
+        "doc_14.txt"
+    ],
+    "bell": [
+        "doc_13.txt",
+        "doc_14.txt"
+    ],
+    "concept": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "header": [
+        "doc_13.txt"
+    ],
+    "flow": [
+        "doc_13.txt",
+        "doc_15.txt",
+        "doc_3.txt",
+        "doc_8.txt"
+    ],
+    "variable": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt"
+    ],
+    "initially": [
+        "doc_13.txt"
+    ],
+    "midlevel": [
+        "doc_13.txt"
+    ],
+    "socket": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "provides": [
+        "doc_13.txt",
+        "doc_9.txt"
+    ],
+    "divide": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_4.txt"
+    ],
+    "foundation": [
+        "doc_13.txt",
+        "doc_2.txt",
+        "doc_9.txt"
+    ],
+    "conditional": [
+        "doc_13.txt"
+    ],
+    "widely": [
+        "doc_13.txt",
+        "doc_2.txt"
+    ],
+    "variadic": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "436": [
+        "doc_13.txt"
+    ],
+    "readwrite": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_8.txt"
+    ],
+    "nested": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "writing": [
+        "doc_13.txt"
+    ],
+    "compound": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "memory": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_6.txt",
+        "doc_8.txt"
+    ],
+    "section": [
+        "doc_13.txt"
+    ],
+    "arithmetic": [
+        "doc_13.txt"
+    ],
+    "highlevel": [
+        "doc_13.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "keyword": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "error": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "keep": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_9.txt"
+    ],
+    "unix": [
+        "doc_13.txt",
+        "doc_14.txt"
+    ],
+    "1972": [
+        "doc_13.txt",
+        "doc_14.txt"
+    ],
+    "compilation": [
+        "doc_13.txt"
+    ],
+    "according": [
+        "doc_13.txt"
+    ],
+    "laboratory": [
+        "doc_13.txt",
+        "doc_14.txt"
+    ],
+    "single": [
+        "doc_13.txt"
+    ],
+    "inline": [
+        "doc_13.txt"
+    ],
+    "ifelse": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "whats": [
+        "doc_13.txt"
+    ],
+    "created": [
+        "doc_13.txt"
+    ],
+    "range": [
+        "doc_13.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_6.txt"
+    ],
+    "fit": [
+        "doc_13.txt",
+        "doc_2.txt"
+    ],
+    "manage": [
+        "doc_13.txt",
+        "doc_2.txt",
+        "doc_6.txt"
+    ],
+    "reading": [
+        "doc_13.txt"
+    ],
+    "efficiently": [
+        "doc_13.txt",
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_8.txt"
+    ],
+    "creating": [
+        "doc_13.txt",
+        "doc_15.txt",
+        "doc_8.txt"
+    ],
+    "statement": [
+        "doc_13.txt"
+    ],
+    "enumeration": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "explores": [
+        "doc_13.txt"
+    ],
+    "passing": [
+        "doc_13.txt",
+        "doc_15.txt"
+    ],
+    "ifelseif": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "signal": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "getc": [
+        "doc_13.txt"
+    ],
+    "date": [
+        "doc_13.txt",
+        "doc_15.txt"
+    ],
+    "remains": [
+        "doc_13.txt"
+    ],
+    "highperformance": [
+        "doc_13.txt"
+    ],
+    "exception": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "build": [
+        "doc_13.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_9.txt"
+    ],
+    "packing": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "strategy": [
+        "doc_13.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_9.txt"
+    ],
+    "preprocessors": [
+        "doc_13.txt"
+    ],
+    "macro": [
+        "doc_13.txt"
+    ],
+    "main": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_4.txt",
+        "doc_8.txt"
+    ],
+    "terminology": [
+        "doc_13.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "delete": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_3.txt",
+        "doc_6.txt"
+    ],
+    "alignment": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_8.txt"
+    ],
+    "file": [
+        "doc_13.txt",
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "reversegeeks": [
+        "doc_14.txt"
+    ],
+    "reverseiteration": [
+        "doc_14.txt"
+    ],
+    "compiled": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "rof": [
+        "doc_14.txt"
+    ],
+    "lexicographically": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "assign": [
+        "doc_14.txt"
+    ],
+    "iterative": [
+        "doc_14.txt"
+    ],
+    "tough": [
+        "doc_14.txt"
+    ],
+    "mock": [
+        "doc_14.txt"
+    ],
+    "demonstrate": [
+        "doc_14.txt",
+        "doc_8.txt"
+    ],
+    "column": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt"
+    ],
+    "duplicate": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_6.txt"
+    ],
+    "degree": [
+        "doc_14.txt"
+    ],
+    "nc0": [
+        "doc_14.txt"
+    ],
+    "temperary": [
+        "doc_14.txt"
+    ],
+    "r": [
+        "doc_14.txt",
+        "doc_2.txt"
+    ],
+    "checkpalindrome": [
+        "doc_14.txt"
+    ],
+    "26": [
+        "doc_14.txt",
+        "doc_9.txt"
+    ],
+    "45": [
+        "doc_14.txt"
+    ],
+    "printing": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "else": [
+        "doc_14.txt"
+    ],
+    "iteration13": [
+        "doc_14.txt"
+    ],
+    "geekeeg": [
+        "doc_14.txt"
+    ],
+    "numberd": [
+        "doc_14.txt"
+    ],
+    "16": [
+        "doc_14.txt",
+        "doc_2.txt"
+    ],
+    "16i": [
+        "doc_14.txt"
+    ],
+    "merge": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt"
+    ],
+    "nn": [
+        "doc_14.txt"
+    ],
+    "greatest": [
+        "doc_14.txt"
+    ],
+    "stringh": [
+        "doc_14.txt"
+    ],
+    "quadratic": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "14": [
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "note": [
+        "doc_14.txt",
+        "doc_8.txt"
+    ],
+    "dd": [
+        "doc_14.txt"
+    ],
+    "21": [
+        "doc_14.txt",
+        "doc_2.txt"
+    ],
+    "192": [
+        "doc_14.txt"
+    ],
+    "gcd": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "stringiterationskeeg": [
+        "doc_14.txt"
+    ],
+    "conclusion": [
+        "doc_14.txt"
+    ],
+    "double": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "null": [
+        "doc_14.txt"
+    ],
+    "90": [
+        "doc_14.txt"
+    ],
+    "begin": [
+        "doc_14.txt"
+    ],
+    "x12": [
+        "doc_14.txt"
+    ],
+    "di": [
+        "doc_14.txt"
+    ],
+    "total": [
+        "doc_14.txt"
+    ],
+    "15937254": [
+        "doc_14.txt"
+    ],
+    "l": [
+        "doc_14.txt"
+    ],
+    "direction": [
+        "doc_14.txt"
+    ],
+    "isarmstrong": [
+        "doc_14.txt"
+    ],
+    "num2": [
+        "doc_14.txt"
+    ],
+    "arr1": [
+        "doc_14.txt"
+    ],
+    "ace": [
+        "doc_14.txt"
+    ],
+    "stdboolh": [
+        "doc_14.txt"
+    ],
+    "false": [
+        "doc_14.txt"
+    ],
+    "inner": [
+        "doc_14.txt"
+    ],
+    "transpose": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_3.txt"
+    ],
+    "defined": [
+        "doc_14.txt",
+        "doc_4.txt"
+    ],
+    "printlist": [
+        "doc_14.txt"
+    ],
+    "subsetsum": [
+        "doc_14.txt"
+    ],
+    "converting": [
+        "doc_14.txt",
+        "doc_9.txt"
+    ],
+    "leapyear": [
+        "doc_14.txt"
+    ],
+    "execute": [
+        "doc_14.txt",
+        "doc_4.txt"
+    ],
+    "implement": [
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_6.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "declaration": [
+        "doc_14.txt"
+    ],
+    "swapping": [
+        "doc_14.txt"
+    ],
+    "xp": [
+        "doc_14.txt"
+    ],
+    "explanation": [
+        "doc_14.txt"
+    ],
+    "starting": [
+        "doc_14.txt",
+        "doc_2.txt"
+    ],
+    "re": [
+        "doc_14.txt"
+    ],
+    "1024": [
+        "doc_14.txt"
+    ],
+    "pi": [
+        "doc_14.txt"
+    ],
+    "nth": [
+        "doc_14.txt",
+        "doc_3.txt"
+    ],
+    "23": [
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_6.txt"
+    ],
+    "5i": [
+        "doc_14.txt"
+    ],
+    "already": [
+        "doc_14.txt",
+        "doc_3.txt"
+    ],
+    "digit": [
+        "doc_14.txt",
+        "doc_3.txt"
+    ],
+    "33": [
+        "doc_14.txt"
+    ],
+    "position": [
+        "doc_14.txt"
+    ],
+    "15942": [
+        "doc_14.txt"
+    ],
+    "prime": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "together": [
+        "doc_14.txt",
+        "doc_3.txt",
+        "doc_8.txt"
+    ],
+    "strlend": [
+        "doc_14.txt"
+    ],
+    "j": [
+        "doc_14.txt"
+    ],
+    "insertionsort": [
+        "doc_14.txt",
+        "doc_4.txt"
+    ],
+    "addition": [
+        "doc_14.txt"
+    ],
+    "arr": [
+        "doc_14.txt"
+    ],
+    "2300": [
+        "doc_14.txt"
+    ],
+    "base": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "start": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_8.txt"
+    ],
+    "palindrome": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_3.txt",
+        "doc_6.txt"
+    ],
+    "28": [
+        "doc_14.txt"
+    ],
+    "stdioh": [
+        "doc_14.txt"
+    ],
+    "raised": [
+        "doc_14.txt"
+    ],
+    "fully": [
+        "doc_14.txt"
+    ],
+    "isfinished": [
+        "doc_14.txt"
+    ],
+    "findroots": [
+        "doc_14.txt"
+    ],
+    "back": [
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_8.txt"
+    ],
+    "rightmost": [
+        "doc_14.txt"
+    ],
+    "strlen": [
+        "doc_14.txt"
+    ],
+    "contiguous": [
+        "doc_14.txt",
+        "doc_2.txt"
+    ],
+    "push": [
+        "doc_14.txt",
+        "doc_8.txt"
+    ],
+    "iterate": [
+        "doc_14.txt"
+    ],
+    "714830823": [
+        "doc_14.txt"
+    ],
+    "thanequal": [
+        "doc_14.txt"
+    ],
+    "n2": [
+        "doc_14.txt"
+    ],
+    "descending": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "maxsofar": [
+        "doc_14.txt"
+    ],
+    "ab": [
+        "doc_14.txt"
+    ],
+    "proficiency": [
+        "doc_14.txt"
+    ],
+    "given": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_3.txt",
+        "doc_6.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "rotating": [
+        "doc_14.txt"
+    ],
+    "inch": [
+        "doc_14.txt"
+    ],
+    "312": [
+        "doc_14.txt"
+    ],
+    "59": [
+        "doc_14.txt"
+    ],
+    "structers": [
+        "doc_14.txt"
+    ],
+    "nonsorted": [
+        "doc_14.txt"
+    ],
+    "satisfies": [
+        "doc_14.txt",
+        "doc_2.txt"
+    ],
+    "guide": [
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "amount": [
+        "doc_14.txt",
+        "doc_4.txt"
+    ],
+    "len": [
+        "doc_14.txt"
+    ],
+    "driver": [
+        "doc_14.txt"
+    ],
+    "name": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_7.txt"
+    ],
+    "suitable": [
+        "doc_14.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "length": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_3.txt"
+    ],
+    "f": [
+        "doc_14.txt"
+    ],
+    "19": [
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_6.txt"
+    ],
+    "42": [
+        "doc_14.txt"
+    ],
+    "strlen13": [
+        "doc_14.txt"
+    ],
+    "rollnumber": [
+        "doc_14.txt"
+    ],
+    "12345": [
+        "doc_14.txt"
+    ],
+    "2000": [
+        "doc_14.txt"
+    ],
+    "everything": [
+        "doc_14.txt"
+    ],
+    "interviewquestions": [
+        "doc_14.txt",
+        "doc_3.txt"
+    ],
+    "lcm": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "nasa": [
+        "doc_14.txt"
+    ],
+    "remaining": [
+        "doc_14.txt"
+    ],
+    "bool": [
+        "doc_14.txt"
+    ],
+    "11i": [
+        "doc_14.txt"
+    ],
+    "img": [
+        "doc_14.txt"
+    ],
+    "ci": [
+        "doc_14.txt"
+    ],
+    "stringiterations": [
+        "doc_14.txt"
+    ],
+    "minidx": [
+        "doc_14.txt"
+    ],
+    "break": [
+        "doc_14.txt",
+        "doc_3.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "principal": [
+        "doc_14.txt"
+    ],
+    "maxendinghere": [
+        "doc_14.txt"
+    ],
+    "rotate": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "checking": [
+        "doc_14.txt"
+    ],
+    "upto": [
+        "doc_14.txt"
+    ],
+    "newnode": [
+        "doc_14.txt"
+    ],
+    "head": [
+        "doc_14.txt",
+        "doc_2.txt"
+    ],
+    "limitsh": [
+        "doc_14.txt"
+    ],
+    "2f": [
+        "doc_14.txt"
+    ],
+    "11011": [
+        "doc_14.txt"
+    ],
+    "swaping": [
+        "doc_14.txt"
+    ],
+    "27": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "interest": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "printarray": [
+        "doc_14.txt"
+    ],
+    "hcf": [
+        "doc_14.txt"
+    ],
+    "maximum": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_3.txt"
+    ],
+    "divisor": [
+        "doc_14.txt"
+    ],
+    "factorialiteration": [
+        "doc_14.txt"
+    ],
+    "struct": [
+        "doc_14.txt"
+    ],
+    "213": [
+        "doc_14.txt"
+    ],
+    "mathh": [
+        "doc_14.txt"
+    ],
+    "mergesort": [
+        "doc_14.txt",
+        "doc_4.txt"
+    ],
+    "ptr": [
+        "doc_14.txt"
+    ],
+    "pattern": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_6.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "newdata": [
+        "doc_14.txt"
+    ],
+    "caculates": [
+        "doc_14.txt"
+    ],
+    "pivot": [
+        "doc_14.txt"
+    ],
+    "hold": [
+        "doc_14.txt"
+    ],
+    "recursiond": [
+        "doc_14.txt"
+    ],
+    "findarea": [
+        "doc_14.txt"
+    ],
+    "321": [
+        "doc_14.txt"
+    ],
+    "low": [
+        "doc_14.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "17": [
+        "doc_14.txt",
+        "doc_2.txt"
+    ],
+    "calling": [
+        "doc_14.txt"
+    ],
+    "widerange": [
+        "doc_14.txt"
+    ],
+    "natural": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "initializing": [
+        "doc_14.txt"
+    ],
+    "corresponding": [
+        "doc_14.txt"
+    ],
+    "add": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_3.txt",
+        "doc_8.txt"
+    ],
+    "level": [
+        "doc_14.txt",
+        "doc_3.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "ncr1": [
+        "doc_14.txt"
+    ],
+    "inchfeet": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "long": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_8.txt"
+    ],
+    "findrepeating": [
+        "doc_14.txt"
+    ],
+    "91": [
+        "doc_14.txt"
+    ],
+    "ncr": [
+        "doc_14.txt"
+    ],
+    "ceilindex": [
+        "doc_14.txt"
+    ],
+    "originalnumber": [
+        "doc_14.txt"
+    ],
+    "11144": [
+        "doc_14.txt"
+    ],
+    "41": [
+        "doc_14.txt"
+    ],
+    "132": [
+        "doc_14.txt"
+    ],
+    "str2": [
+        "doc_14.txt"
+    ],
+    "prev": [
+        "doc_14.txt"
+    ],
+    "high": [
+        "doc_14.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "pas": [
+        "doc_14.txt",
+        "doc_8.txt"
+    ],
+    "char": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "stdlibh": [
+        "doc_14.txt"
+    ],
+    "complete": [
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "microsoft": [
+        "doc_14.txt",
+        "doc_2.txt"
+    ],
+    "detailed": [
+        "doc_14.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "reversed": [
+        "doc_14.txt"
+    ],
+    "true": [
+        "doc_14.txt"
+    ],
+    "sqrtval": [
+        "doc_14.txt"
+    ],
+    "arr3": [
+        "doc_14.txt"
+    ],
+    "power": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_8.txt"
+    ],
+    "dimension": [
+        "doc_14.txt"
+    ],
+    "quicksort": [
+        "doc_14.txt",
+        "doc_4.txt"
+    ],
+    "const": [
+        "doc_14.txt"
+    ],
+    "information": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_6.txt",
+        "doc_8.txt"
+    ],
+    "successful": [
+        "doc_14.txt"
+    ],
+    "prepare": [
+        "doc_14.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "bubblesort": [
+        "doc_14.txt",
+        "doc_4.txt"
+    ],
+    "kadanes": [
+        "doc_14.txt"
+    ],
+    "ele": [
+        "doc_14.txt"
+    ],
+    "outer": [
+        "doc_14.txt"
+    ],
+    "number15942": [
+        "doc_14.txt"
+    ],
+    "diagonal": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "float": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "individual": [
+        "doc_14.txt",
+        "doc_2.txt"
+    ],
+    "findceil": [
+        "doc_14.txt"
+    ],
+    "traversal": [
+        "doc_14.txt",
+        "doc_3.txt",
+        "doc_4.txt"
+    ],
+    "extra": [
+        "doc_14.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_8.txt"
+    ],
+    "13431": [
+        "doc_14.txt"
+    ],
+    "initial": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_8.txt"
+    ],
+    "34": [
+        "doc_14.txt"
+    ],
+    "31": [
+        "doc_14.txt"
+    ],
+    "24951": [
+        "doc_14.txt"
+    ],
+    "bubble": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "third": [
+        "doc_14.txt"
+    ],
+    "56": [
+        "doc_14.txt"
+    ],
+    "xor": [
+        "doc_14.txt",
+        "doc_3.txt",
+        "doc_6.txt"
+    ],
+    "equation": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "ahead": [
+        "doc_14.txt"
+    ],
+    "x": [
+        "doc_14.txt"
+    ],
+    "similar": [
+        "doc_14.txt"
+    ],
+    "recursive": [
+        "doc_14.txt"
+    ],
+    "6227020800": [
+        "doc_14.txt"
+    ],
+    "2008": [
+        "doc_14.txt"
+    ],
+    "qsort": [
+        "doc_14.txt"
+    ],
+    "112311": [
+        "doc_14.txt"
+    ],
+    "lld": [
+        "doc_14.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "array28": [
+        "doc_14.txt"
+    ],
+    "node": [
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_6.txt"
+    ],
+    "00": [
+        "doc_14.txt"
+    ],
+    "star": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "swap": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_3.txt"
+    ],
+    "leftmost": [
+        "doc_14.txt"
+    ],
+    "series": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "solution": [
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_9.txt"
+    ],
+    "yp": [
+        "doc_14.txt"
+    ],
+    "space": [
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt"
+    ],
+    "ascending": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "102301": [
+        "doc_14.txt"
+    ],
+    "ax2": [
+        "doc_14.txt"
+    ],
+    "jul": [
+        "doc_14.txt",
+        "doc_6.txt"
+    ],
+    "matrix": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt"
+    ],
+    "part": [
+        "doc_14.txt",
+        "doc_6.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "sortedpermutations": [
+        "doc_14.txt"
+    ],
+    "b": [
+        "doc_14.txt",
+        "doc_4.txt"
+    ],
+    "ispalindrome": [
+        "doc_14.txt"
+    ],
+    "factorial": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_3.txt"
+    ],
+    "geeks3": [
+        "doc_14.txt"
+    ],
+    "static": [
+        "doc_14.txt"
+    ],
+    "form": [
+        "doc_14.txt",
+        "doc_9.txt"
+    ],
+    "feetsum": [
+        "doc_14.txt"
+    ],
+    "offer": [
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_9.txt"
+    ],
+    "36": [
+        "doc_14.txt"
+    ],
+    "orignal": [
+        "doc_14.txt"
+    ],
+    "81": [
+        "doc_14.txt"
+    ],
+    "recursion362880": [
+        "doc_14.txt"
+    ],
+    "opera": [
+        "doc_14.txt"
+    ],
+    "permutation": [
+        "doc_14.txt"
+    ],
+    "ending": [
+        "doc_14.txt"
+    ],
+    "possible": [
+        "doc_14.txt",
+        "doc_3.txt"
+    ],
+    "copy": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "76": [
+        "doc_14.txt"
+    ],
+    "lf": [
+        "doc_14.txt"
+    ],
+    "arr2": [
+        "doc_14.txt"
+    ],
+    "rev": [
+        "doc_14.txt"
+    ],
+    "3142": [
+        "doc_14.txt"
+    ],
+    "found": [
+        "doc_14.txt",
+        "doc_2.txt"
+    ],
+    "array23": [
+        "doc_14.txt"
+    ],
+    "index": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt"
+    ],
+    "43": [
+        "doc_14.txt"
+    ],
+    "triangle": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "38": [
+        "doc_14.txt"
+    ],
+    "move": [
+        "doc_14.txt"
+    ],
+    "traversing": [
+        "doc_14.txt"
+    ],
+    "num1": [
+        "doc_14.txt"
+    ],
+    "pascal": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "78550000": [
+        "doc_14.txt"
+    ],
+    "complexnumber": [
+        "doc_14.txt"
+    ],
+    "insertion": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_6.txt"
+    ],
+    "value": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt"
+    ],
+    "39": [
+        "doc_14.txt"
+    ],
+    "an": [
+        "doc_14.txt"
+    ],
+    "sizeof": [
+        "doc_14.txt"
+    ],
+    "iterationd": [
+        "doc_14.txt"
+    ],
+    "stored": [
+        "doc_14.txt",
+        "doc_2.txt"
+    ],
+    "124259": [
+        "doc_14.txt"
+    ],
+    "continue": [
+        "doc_14.txt"
+    ],
+    "without": [
+        "doc_14.txt",
+        "doc_3.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "curr": [
+        "doc_14.txt"
+    ],
+    "record": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_8.txt"
+    ],
+    "learner": [
+        "doc_14.txt"
+    ],
+    "findsmalllarge": [
+        "doc_14.txt"
+    ],
+    "400": [
+        "doc_14.txt"
+    ],
+    "print": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_3.txt"
+    ],
+    "printf": [
+        "doc_14.txt"
+    ],
+    "integral": [
+        "doc_14.txt"
+    ],
+    "clockwise": [
+        "doc_14.txt"
+    ],
+    "respectively": [
+        "doc_14.txt"
+    ],
+    "geeks1": [
+        "doc_14.txt"
+    ],
+    "iteratively": [
+        "doc_14.txt"
+    ],
+    "distance": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_3.txt"
+    ],
+    "geeks2": [
+        "doc_14.txt"
+    ],
+    "minimum": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_6.txt"
+    ],
+    "flag": [
+        "doc_14.txt"
+    ],
+    "exceeds": [
+        "doc_14.txt"
+    ],
+    "present": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "83": [
+        "doc_14.txt"
+    ],
+    "37": [
+        "doc_14.txt"
+    ],
+    "48": [
+        "doc_14.txt"
+    ],
+    "73": [
+        "doc_14.txt"
+    ],
+    "570": [
+        "doc_14.txt"
+    ],
+    "among": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_3.txt",
+        "doc_8.txt"
+    ],
+    "2002": [
+        "doc_14.txt"
+    ],
+    "equal": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "semicolon": [
+        "doc_14.txt"
+    ],
+    "inchsum": [
+        "doc_14.txt"
+    ],
+    "cnt": [
+        "doc_14.txt"
+    ],
+    "55": [
+        "doc_14.txt"
+    ],
+    "student": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "annual": [
+        "doc_14.txt"
+    ],
+    "crack": [
+        "doc_14.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "1634": [
+        "doc_14.txt"
+    ],
+    "typedef": [
+        "doc_14.txt"
+    ],
+    "recursion13": [
+        "doc_14.txt"
+    ],
+    "generatenthrow": [
+        "doc_14.txt"
+    ],
+    "convert": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "44": [
+        "doc_14.txt"
+    ],
+    "invalid": [
+        "doc_14.txt"
+    ],
+    "32": [
+        "doc_14.txt"
+    ],
+    "stringgeeks": [
+        "doc_14.txt"
+    ],
+    "intches": [
+        "doc_14.txt"
+    ],
+    "term": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "replace": [
+        "doc_14.txt"
+    ],
+    "rotation": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "subset": [
+        "doc_14.txt",
+        "doc_3.txt"
+    ],
+    "intmin": [
+        "doc_14.txt"
+    ],
+    "character": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_3.txt"
+    ],
+    "24": [
+        "doc_14.txt"
+    ],
+    "934": [
+        "doc_14.txt"
+    ],
+    "addab": [
+        "doc_14.txt"
+    ],
+    "current": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_8.txt"
+    ],
+    "comprehensive": [
+        "doc_14.txt",
+        "doc_8.txt"
+    ],
+    "calculate": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "fibonacciiteration": [
+        "doc_14.txt"
+    ],
+    "procedural": [
+        "doc_14.txt"
+    ],
+    "120": [
+        "doc_14.txt"
+    ],
+    "selection": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "headref": [
+        "doc_14.txt"
+    ],
+    "traverse": [
+        "doc_14.txt",
+        "doc_6.txt"
+    ],
+    "many": [
+        "doc_14.txt",
+        "doc_2.txt"
+    ],
+    "22": [
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_5.txt",
+        "doc_8.txt"
+    ],
+    "iteration": [
+        "doc_14.txt"
+    ],
+    "merged": [
+        "doc_14.txt"
+    ],
+    "reverse": [
+        "doc_14.txt",
+        "doc_15.txt",
+        "doc_3.txt",
+        "doc_6.txt",
+        "doc_7.txt"
+    ],
+    "image": [
+        "doc_14.txt",
+        "doc_8.txt"
+    ],
+    "getchar": [
+        "doc_14.txt"
+    ],
+    "recursively": [
+        "doc_14.txt"
+    ],
+    "leap": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "front": [
+        "doc_14.txt"
+    ],
+    "new": [
+        "doc_14.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "armstrong": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "foot": [
+        "doc_14.txt"
+    ],
+    "refer": [
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_6.txt"
+    ],
+    "cyclic": [
+        "doc_14.txt"
+    ],
+    "roll": [
+        "doc_14.txt"
+    ],
+    "1r": [
+        "doc_14.txt"
+    ],
+    "year": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "also": [
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_8.txt"
+    ],
+    "findsum": [
+        "doc_14.txt"
+    ],
+    "pow": [
+        "doc_14.txt"
+    ],
+    "231": [
+        "doc_14.txt"
+    ],
+    "str": [
+        "doc_14.txt"
+    ],
+    "comparing": [
+        "doc_14.txt"
+    ],
+    "bx": [
+        "doc_14.txt"
+    ],
+    "98": [
+        "doc_14.txt"
+    ],
+    "n1": [
+        "doc_14.txt"
+    ],
+    "empty": [
+        "doc_14.txt"
+    ],
+    "25": [
+        "doc_14.txt",
+        "doc_2.txt"
+    ],
+    "pyramid": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "linkedin": [
+        "doc_14.txt"
+    ],
+    "30": [
+        "doc_14.txt",
+        "doc_9.txt"
+    ],
+    "skeeg": [
+        "doc_14.txt"
+    ],
+    "val": [
+        "doc_14.txt"
+    ],
+    "calculating": [
+        "doc_14.txt"
+    ],
+    "temp": [
+        "doc_14.txt"
+    ],
+    "rate": [
+        "doc_14.txt",
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "int": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "40": [
+        "doc_14.txt"
+    ],
+    "unsigned": [
+        "doc_14.txt"
+    ],
+    "123": [
+        "doc_14.txt"
+    ],
+    "decimal": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "age": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "exploring": [
+        "doc_14.txt"
+    ],
+    "circle": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "selectionsort": [
+        "doc_14.txt",
+        "doc_4.txt"
+    ],
+    "void": [
+        "doc_14.txt"
+    ],
+    "0062746": [
+        "doc_14.txt"
+    ],
+    "51": [
+        "doc_14.txt"
+    ],
+    "end": [
+        "doc_14.txt",
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_8.txt"
+    ],
+    "sortascdesc": [
+        "doc_14.txt"
+    ],
+    "weve": [
+        "doc_14.txt"
+    ],
+    "boundary": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "finding": [
+        "doc_14.txt"
+    ],
+    "replacing": [
+        "doc_14.txt",
+        "doc_15.txt"
+    ],
+    "divisible": [
+        "doc_14.txt"
+    ],
+    "floatingpoint": [
+        "doc_15.txt"
+    ],
+    "remainder": [
+        "doc_15.txt"
+    ],
+    "mismatch": [
+        "doc_15.txt"
+    ],
+    "solving": [
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_8.txt"
+    ],
+    "insert": [
+        "doc_15.txt",
+        "doc_3.txt",
+        "doc_6.txt"
+    ],
+    "generate": [
+        "doc_15.txt"
+    ],
+    "floyds": [
+        "doc_15.txt"
+    ],
+    "express": [
+        "doc_15.txt"
+    ],
+    "substring": [
+        "doc_15.txt",
+        "doc_3.txt",
+        "doc_6.txt"
+    ],
+    "concatenate": [
+        "doc_15.txt"
+    ],
+    "content": [
+        "doc_15.txt",
+        "doc_4.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "ampm": [
+        "doc_15.txt"
+    ],
+    "negative": [
+        "doc_15.txt"
+    ],
+    "ascii": [
+        "doc_15.txt"
+    ],
+    "graphic": [
+        "doc_15.txt"
+    ],
+    "append": [
+        "doc_15.txt"
+    ],
+    "determinant": [
+        "doc_15.txt"
+    ],
+    "compute": [
+        "doc_15.txt",
+        "doc_2.txt"
+    ],
+    "maximize": [
+        "doc_15.txt"
+    ],
+    "abhishek1": [
+        "doc_15.txt",
+        "doc_7.txt"
+    ],
+    "consonant": [
+        "doc_15.txt"
+    ],
+    "vowel": [
+        "doc_15.txt"
+    ],
+    "gmt": [
+        "doc_15.txt"
+    ],
+    "perimeter": [
+        "doc_15.txt"
+    ],
+    "asked": [
+        "doc_15.txt",
+        "doc_3.txt",
+        "doc_5.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "full": [
+        "doc_15.txt"
+    ],
+    "conversion": [
+        "doc_15.txt",
+        "doc_9.txt"
+    ],
+    "odd": [
+        "doc_15.txt"
+    ],
+    "flexible": [
+        "doc_15.txt",
+        "doc_9.txt"
+    ],
+    "nonrepeating": [
+        "doc_15.txt"
+    ],
+    "factor": [
+        "doc_15.txt"
+    ],
+    "interval": [
+        "doc_15.txt",
+        "doc_3.txt",
+        "doc_6.txt",
+        "doc_8.txt"
+    ],
+    "interchange": [
+        "doc_15.txt"
+    ],
+    "across": [
+        "doc_15.txt",
+        "doc_4.txt",
+        "doc_8.txt"
+    ],
+    "draw": [
+        "doc_15.txt",
+        "doc_8.txt"
+    ],
+    "boolean": [
+        "doc_15.txt",
+        "doc_3.txt"
+    ],
+    "remove": [
+        "doc_15.txt",
+        "doc_3.txt"
+    ],
+    "continuous": [
+        "doc_15.txt"
+    ],
+    "local": [
+        "doc_15.txt"
+    ],
+    "declare": [
+        "doc_15.txt"
+    ],
+    "table": [
+        "doc_15.txt",
+        "doc_4.txt",
+        "doc_6.txt"
+    ],
+    "text": [
+        "doc_15.txt"
+    ],
+    "display": [
+        "doc_15.txt"
+    ],
+    "id": [
+        "doc_15.txt"
+    ],
+    "temporary": [
+        "doc_15.txt"
+    ],
+    "another": [
+        "doc_15.txt",
+        "doc_3.txt",
+        "doc_8.txt"
+    ],
+    "io": [
+        "doc_15.txt"
+    ],
+    "rename": [
+        "doc_15.txt"
+    ],
+    "even": [
+        "doc_15.txt"
+    ],
+    "1000": [
+        "doc_15.txt"
+    ],
+    "celsius": [
+        "doc_15.txt"
+    ],
+    "trace": [
+        "doc_15.txt",
+        "doc_2.txt",
+        "doc_8.txt"
+    ],
+    "2d": [
+        "doc_15.txt"
+    ],
+    "inverted": [
+        "doc_15.txt"
+    ],
+    "anything": [
+        "doc_15.txt",
+        "doc_8.txt"
+    ],
+    "practicing": [
+        "doc_15.txt"
+    ],
+    "fahrenheit": [
+        "doc_15.txt"
+    ],
+    "runtime": [
+        "doc_15.txt"
+    ],
+    "octal": [
+        "doc_15.txt"
+    ],
+    "readonly": [
+        "doc_15.txt"
+    ],
+    "z": [
+        "doc_15.txt"
+    ],
+    "229": [
+        "doc_15.txt"
+    ],
+    "multiply": [
+        "doc_15.txt"
+    ],
+    "zip": [
+        "doc_15.txt"
+    ],
+    "unreachable": [
+        "doc_15.txt"
+    ],
+    "frequently": [
+        "doc_15.txt"
+    ],
+    "look": [
+        "doc_15.txt",
+        "doc_6.txt"
+    ],
+    "twodimensional": [
+        "doc_15.txt",
+        "doc_2.txt"
+    ],
+    "integer": [
+        "doc_15.txt"
+    ],
+    "calculator": [
+        "doc_15.txt"
+    ],
+    "split": [
+        "doc_15.txt"
+    ],
+    "entered": [
+        "doc_15.txt"
+    ],
+    "positive": [
+        "doc_15.txt",
+        "doc_3.txt"
+    ],
+    "unicode": [
+        "doc_15.txt"
+    ],
+    "letter": [
+        "doc_15.txt"
+    ],
+    "simple": [
+        "doc_15.txt"
+    ],
+    "24hour": [
+        "doc_15.txt"
+    ],
+    "neon": [
+        "doc_15.txt"
+    ],
+    "digital": [
+        "doc_15.txt"
+    ],
+    "quotient": [
+        "doc_15.txt"
+    ],
+    "hexadecimal": [
+        "doc_15.txt"
+    ],
+    "alphabet": [
+        "doc_15.txt",
+        "doc_2.txt"
+    ],
+    "pangram": [
+        "doc_15.txt"
+    ],
+    "match": [
+        "doc_15.txt"
+    ],
+    "calendar": [
+        "doc_15.txt"
+    ],
+    "hollow": [
+        "doc_15.txt"
+    ],
+    "180": [
+        "doc_15.txt"
+    ],
+    "multiplication": [
+        "doc_15.txt",
+        "doc_3.txt"
+    ],
+    "diamond": [
+        "doc_15.txt"
+    ],
+    "average": [
+        "doc_15.txt"
+    ],
+    "cbased": [
+        "doc_15.txt"
+    ],
+    "occurrence": [
+        "doc_15.txt"
+    ],
+    "singly": [
+        "doc_15.txt"
+    ],
+    "rectangle": [
+        "doc_15.txt"
+    ],
+    "minute": [
+        "doc_15.txt"
+    ],
+    "floyd": [
+        "doc_15.txt"
+    ],
+    "clock": [
+        "doc_15.txt"
+    ],
+    "source": [
+        "doc_15.txt"
+    ],
+    "128k": [
+        "doc_2.txt"
+    ],
+    "step": [
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "taken": [
+        "doc_2.txt"
+    ],
+    "random": [
+        "doc_2.txt"
+    ],
+    "redblack": [
+        "doc_2.txt",
+        "doc_6.txt"
+    ],
+    "magic": [
+        "doc_2.txt"
+    ],
+    "simpler": [
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_9.txt"
+    ],
+    "commonly": [
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "branch": [
+        "doc_2.txt"
+    ],
+    "bit": [
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt"
+    ],
+    "apple": [
+        "doc_2.txt"
+    ],
+    "accessed": [
+        "doc_2.txt",
+        "doc_8.txt"
+    ],
+    "continues": [
+        "doc_2.txt"
+    ],
+    "roadmap": [
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "called": [
+        "doc_2.txt"
+    ],
+    "sequence": [
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "option": [
+        "doc_2.txt"
+    ],
+    "particularly": [
+        "doc_2.txt"
+    ],
+    "rectangular": [
+        "doc_2.txt"
+    ],
+    "deletion": [
+        "doc_2.txt",
+        "doc_6.txt"
+    ],
+    "usually": [
+        "doc_2.txt"
+    ],
+    "apps": [
+        "doc_2.txt"
+    ],
+    "represented": [
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_6.txt"
+    ],
+    "lgorithms": [
+        "doc_2.txt"
+    ],
+    "situation": [
+        "doc_2.txt",
+        "doc_9.txt"
+    ],
+    "required": [
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_8.txt"
+    ],
+    "chooses": [
+        "doc_2.txt"
+    ],
+    "analyze": [
+        "doc_2.txt",
+        "doc_9.txt"
+    ],
+    "subproblem": [
+        "doc_2.txt"
+    ],
+    "balanced": [
+        "doc_2.txt",
+        "doc_4.txt"
+    ],
+    "arrange": [
+        "doc_2.txt"
+    ],
+    "problemsolving": [
+        "doc_2.txt"
+    ],
+    "engine": [
+        "doc_2.txt"
+    ],
+    "dividing": [
+        "doc_2.txt",
+        "doc_8.txt"
+    ],
+    "combinatorial": [
+        "doc_2.txt"
+    ],
+    "managing": [
+        "doc_2.txt"
+    ],
+    "piece": [
+        "doc_2.txt"
+    ],
+    "randomized": [
+        "doc_2.txt",
+        "doc_6.txt"
+    ],
+    "vertex": [
+        "doc_2.txt"
+    ],
+    "domain": [
+        "doc_2.txt",
+        "doc_7.txt"
+    ],
+    "broken": [
+        "doc_2.txt"
+    ],
+    "hash": [
+        "doc_2.txt",
+        "doc_4.txt"
+    ],
+    "beginning": [
+        "doc_2.txt"
+    ],
+    "significant": [
+        "doc_2.txt",
+        "doc_9.txt"
+    ],
+    "maintaining": [
+        "doc_2.txt",
+        "doc_9.txt"
+    ],
+    "crucial": [
+        "doc_2.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "related": [
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_5.txt"
+    ],
+    "gaming": [
+        "doc_2.txt",
+        "doc_8.txt"
+    ],
+    "solve": [
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_9.txt"
+    ],
+    "large": [
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "breaking": [
+        "doc_2.txt"
+    ],
+    "subproblems": [
+        "doc_2.txt"
+    ],
+    "datasets": [
+        "doc_2.txt",
+        "doc_8.txt"
+    ],
+    "conquer": [
+        "doc_2.txt",
+        "doc_4.txt"
+    ],
+    "every": [
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_5.txt",
+        "doc_8.txt"
+    ],
+    "removed": [
+        "doc_2.txt"
+    ],
+    "arranged": [
+        "doc_2.txt"
+    ],
+    "heap": [
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_5.txt"
+    ],
+    "gps": [
+        "doc_2.txt"
+    ],
+    "limited": [
+        "doc_2.txt"
+    ],
+    "obvious": [
+        "doc_2.txt"
+    ],
+    "global": [
+        "doc_2.txt"
+    ],
+    "generates": [
+        "doc_2.txt"
+    ],
+    "matrixgrid": [
+        "doc_2.txt"
+    ],
+    "revert": [
+        "doc_2.txt"
+    ],
+    "obtain": [
+        "doc_2.txt"
+    ],
+    "recommended": [
+        "doc_2.txt",
+        "doc_6.txt",
+        "doc_9.txt"
+    ],
+    "lifo": [
+        "doc_2.txt"
+    ],
+    "mathematical": [
+        "doc_2.txt",
+        "doc_4.txt"
+    ],
+    "alphabetical": [
+        "doc_2.txt"
+    ],
+    "randomness": [
+        "doc_2.txt"
+    ],
+    "english": [
+        "doc_2.txt"
+    ],
+    "polygon": [
+        "doc_2.txt"
+    ],
+    "chatbots": [
+        "doc_2.txt"
+    ],
+    "sliding": [
+        "doc_2.txt",
+        "doc_5.txt"
+    ],
+    "acceptable": [
+        "doc_2.txt"
+    ],
+    "decisionmaking": [
+        "doc_2.txt"
+    ],
+    "quickly": [
+        "doc_2.txt"
+    ],
+    "query": [
+        "doc_2.txt",
+        "doc_6.txt",
+        "doc_7.txt"
+    ],
+    "bound": [
+        "doc_2.txt",
+        "doc_8.txt"
+    ],
+    "connected": [
+        "doc_2.txt",
+        "doc_3.txt"
+    ],
+    "linksthat": [
+        "doc_2.txt"
+    ],
+    "span": [
+        "doc_2.txt"
+    ],
+    "backtracking": [
+        "doc_2.txt",
+        "doc_4.txt",
+        "doc_5.txt"
+    ],
+    "explored": [
+        "doc_2.txt"
+    ],
+    "entity": [
+        "doc_2.txt",
+        "doc_9.txt"
+    ],
+    "doubleended": [
+        "doc_2.txt"
+    ],
+    "organizes": [
+        "doc_2.txt"
+    ],
+    "combining": [
+        "doc_2.txt"
+    ],
+    "consisting": [
+        "doc_2.txt"
+    ],
+    "storing": [
+        "doc_2.txt",
+        "doc_4.txt"
+    ],
+    "always": [
+        "doc_2.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "hierarchical": [
+        "doc_2.txt"
+    ],
+    "constanttime": [
+        "doc_2.txt"
+    ],
+    "ata": [
+        "doc_2.txt"
+    ],
+    "message": [
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "immediate": [
+        "doc_2.txt"
+    ],
+    "allocated": [
+        "doc_2.txt"
+    ],
+    "lead": [
+        "doc_2.txt",
+        "doc_9.txt"
+    ],
+    "numerical": [
+        "doc_2.txt"
+    ],
+    "worst": [
+        "doc_2.txt"
+    ],
+    "give": [
+        "doc_2.txt"
+    ],
+    "google": [
+        "doc_2.txt"
+    ],
+    "please": [
+        "doc_2.txt",
+        "doc_3.txt"
+    ],
+    "scenario": [
+        "doc_2.txt"
+    ],
+    "principle": [
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "probabilistic": [
+        "doc_2.txt"
+    ],
+    "rishabhprabhu": [
+        "doc_2.txt"
+    ],
+    "added": [
+        "doc_2.txt"
+    ],
+    "child": [
+        "doc_2.txt"
+    ],
+    "heavily": [
+        "doc_2.txt"
+    ],
+    "moment": [
+        "doc_2.txt"
+    ],
+    "computation": [
+        "doc_2.txt"
+    ],
+    "fixedsize": [
+        "doc_2.txt"
+    ],
+    "realtime": [
+        "doc_2.txt",
+        "doc_8.txt"
+    ],
+    "deque": [
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_5.txt"
+    ],
+    "nonlinear": [
+        "doc_2.txt"
+    ],
+    "allows": [
+        "doc_2.txt",
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "geometric": [
+        "doc_2.txt"
+    ],
+    "typically": [
+        "doc_2.txt",
+        "doc_4.txt"
+    ],
+    "priority": [
+        "doc_2.txt"
+    ],
+    "window": [
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_5.txt"
+    ],
+    "boost": [
+        "doc_2.txt"
+    ],
+    "immutable": [
+        "doc_2.txt"
+    ],
+    "stock": [
+        "doc_2.txt",
+        "doc_3.txt"
+    ],
+    "systematically": [
+        "doc_2.txt"
+    ],
+    "atleast": [
+        "doc_2.txt"
+    ],
+    "sequentially": [
+        "doc_2.txt"
+    ],
+    "allowing": [
+        "doc_2.txt",
+        "doc_8.txt"
+    ],
+    "eliminating": [
+        "doc_2.txt"
+    ],
+    "previous": [
+        "doc_2.txt"
+    ],
+    "certain": [
+        "doc_2.txt",
+        "doc_8.txt"
+    ],
+    "location": [
+        "doc_2.txt"
+    ],
+    "systematic": [
+        "doc_2.txt"
+    ],
+    "lower": [
+        "doc_2.txt"
+    ],
+    "finite": [
+        "doc_2.txt"
+    ],
+    "histogram": [
+        "doc_2.txt",
+        "doc_3.txt"
+    ],
+    "intersection": [
+        "doc_2.txt"
+    ],
+    "follows": [
+        "doc_2.txt",
+        "doc_8.txt"
+    ],
+    "grid": [
+        "doc_2.txt",
+        "doc_3.txt"
+    ],
+    "choice": [
+        "doc_2.txt"
+    ],
+    "instance": [
+        "doc_2.txt"
+    ],
+    "ie": [
+        "doc_2.txt"
+    ],
+    "scheduling": [
+        "doc_2.txt"
+    ],
+    "stand": [
+        "doc_2.txt"
+    ],
+    "locally": [
+        "doc_2.txt"
+    ],
+    "formula": [
+        "doc_2.txt"
+    ],
+    "optimal": [
+        "doc_2.txt",
+        "doc_6.txt",
+        "doc_9.txt"
+    ],
+    "learned": [
+        "doc_2.txt"
+    ],
+    "choosing": [
+        "doc_2.txt",
+        "doc_7.txt"
+    ],
+    "relationship": [
+        "doc_2.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "property": [
+        "doc_2.txt",
+        "doc_9.txt"
+    ],
+    "tructures": [
+        "doc_2.txt"
+    ],
+    "connect": [
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_8.txt"
+    ],
+    "redundant": [
+        "doc_2.txt"
+    ],
+    "amazon": [
+        "doc_2.txt",
+        "doc_9.txt"
+    ],
+    "feasible": [
+        "doc_2.txt"
+    ],
+    "prefix": [
+        "doc_2.txt",
+        "doc_3.txt",
+        "doc_6.txt"
+    ],
+    "fifo": [
+        "doc_2.txt"
+    ],
+    "sell": [
+        "doc_3.txt"
+    ],
+    "consecutive": [
+        "doc_3.txt"
+    ],
+    "sail": [
+        "doc_3.txt"
+    ],
+    "148": [
+        "doc_3.txt"
+    ],
+    "container": [
+        "doc_3.txt"
+    ],
+    "reach": [
+        "doc_3.txt"
+    ],
+    "topicwise": [
+        "doc_3.txt",
+        "doc_4.txt"
+    ],
+    "bridge": [
+        "doc_3.txt"
+    ],
+    "sheet": [
+        "doc_3.txt",
+        "doc_5.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "distribution": [
+        "doc_3.txt"
+    ],
+    "fresher": [
+        "doc_3.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "knapsack": [
+        "doc_3.txt"
+    ],
+    "except": [
+        "doc_3.txt"
+    ],
+    "deserialize": [
+        "doc_3.txt",
+        "doc_6.txt"
+    ],
+    "subarrays": [
+        "doc_3.txt"
+    ],
+    "cutting": [
+        "doc_3.txt"
+    ],
+    "experienced": [
+        "doc_3.txt"
+    ],
+    "increasing": [
+        "doc_3.txt"
+    ],
+    "reorder": [
+        "doc_3.txt"
+    ],
+    "depth": [
+        "doc_3.txt",
+        "doc_6.txt"
+    ],
+    "page": [
+        "doc_3.txt",
+        "doc_8.txt"
+    ],
+    "obstacle": [
+        "doc_3.txt"
+    ],
+    "inversion": [
+        "doc_3.txt",
+        "doc_9.txt"
+    ],
+    "topological": [
+        "doc_3.txt"
+    ],
+    "01": [
+        "doc_3.txt"
+    ],
+    "bst": [
+        "doc_3.txt",
+        "doc_4.txt"
+    ],
+    "valid": [
+        "doc_3.txt"
+    ],
+    "chain": [
+        "doc_3.txt"
+    ],
+    "component": [
+        "doc_3.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "detect": [
+        "doc_3.txt"
+    ],
+    "egg": [
+        "doc_3.txt"
+    ],
+    "palindromic": [
+        "doc_3.txt",
+        "doc_6.txt"
+    ],
+    "island": [
+        "doc_3.txt"
+    ],
+    "decent": [
+        "doc_3.txt"
+    ],
+    "throw": [
+        "doc_3.txt"
+    ],
+    "schedule": [
+        "doc_3.txt"
+    ],
+    "rain": [
+        "doc_3.txt"
+    ],
+    "postfix": [
+        "doc_3.txt"
+    ],
+    "adjacent": [
+        "doc_3.txt"
+    ],
+    "focused": [
+        "doc_3.txt"
+    ],
+    "revision": [
+        "doc_3.txt"
+    ],
+    "unique": [
+        "doc_3.txt"
+    ],
+    "infix": [
+        "doc_3.txt"
+    ],
+    "ancestor": [
+        "doc_3.txt"
+    ],
+    "bipartite": [
+        "doc_3.txt"
+    ],
+    "dropping": [
+        "doc_3.txt"
+    ],
+    "region": [
+        "doc_3.txt"
+    ],
+    "decoding": [
+        "doc_3.txt"
+    ],
+    "inorder": [
+        "doc_3.txt"
+    ],
+    "trapping": [
+        "doc_3.txt"
+    ],
+    "clone": [
+        "doc_3.txt"
+    ],
+    "combination": [
+        "doc_3.txt"
+    ],
+    "p": [
+        "doc_3.txt",
+        "doc_4.txt"
+    ],
+    "college": [
+        "doc_3.txt"
+    ],
+    "replacement": [
+        "doc_3.txt"
+    ],
+    "sep": [
+        "doc_3.txt",
+        "doc_5.txt"
+    ],
+    "placement": [
+        "doc_3.txt",
+        "doc_5.txt"
+    ],
+    "rod": [
+        "doc_3.txt"
+    ],
+    "stair": [
+        "doc_3.txt"
+    ],
+    "pinkigfg": [
+        "doc_3.txt",
+        "doc_4.txt"
+    ],
+    "lowest": [
+        "doc_3.txt"
+    ],
+    "counting": [
+        "doc_3.txt"
+    ],
+    "serialize": [
+        "doc_3.txt",
+        "doc_6.txt"
+    ],
+    "manipulation": [
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_6.txt"
+    ],
+    "pool": [
+        "doc_3.txt"
+    ],
+    "land": [
+        "doc_3.txt"
+    ],
+    "interviewpreparation": [
+        "doc_3.txt",
+        "doc_5.txt"
+    ],
+    "dsa360\u00b0": [
+        "doc_3.txt"
+    ],
+    "circular": [
+        "doc_3.txt",
+        "doc_4.txt"
+    ],
+    "snake": [
+        "doc_3.txt"
+    ],
+    "round": [
+        "doc_3.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "pacific": [
+        "doc_3.txt"
+    ],
+    "chocolate": [
+        "doc_3.txt"
+    ],
+    "containing": [
+        "doc_3.txt"
+    ],
+    "ladder": [
+        "doc_3.txt"
+    ],
+    "preorder": [
+        "doc_3.txt"
+    ],
+    "flood": [
+        "doc_3.txt"
+    ],
+    "rope": [
+        "doc_3.txt"
+    ],
+    "know": [
+        "doc_3.txt",
+        "doc_8.txt"
+    ],
+    "dice": [
+        "doc_3.txt"
+    ],
+    "water": [
+        "doc_3.txt"
+    ],
+    "subtree": [
+        "doc_3.txt"
+    ],
+    "longest": [
+        "doc_3.txt",
+        "doc_6.txt"
+    ],
+    "mirror": [
+        "doc_3.txt",
+        "doc_6.txt"
+    ],
+    "construct": [
+        "doc_3.txt"
+    ],
+    "boundeddifference": [
+        "doc_3.txt"
+    ],
+    "subsequence": [
+        "doc_3.txt"
+    ],
+    "sized": [
+        "doc_3.txt"
+    ],
+    "coin": [
+        "doc_3.txt"
+    ],
+    "vast": [
+        "doc_3.txt"
+    ],
+    "allocate": [
+        "doc_3.txt"
+    ],
+    "invertflip": [
+        "doc_3.txt"
+    ],
+    "160": [
+        "doc_3.txt",
+        "doc_5.txt"
+    ],
+    "path": [
+        "doc_3.txt",
+        "doc_4.txt",
+        "doc_6.txt",
+        "doc_9.txt"
+    ],
+    "atlantic": [
+        "doc_3.txt"
+    ],
+    "strongly": [
+        "doc_3.txt"
+    ],
+    "sentence": [
+        "doc_3.txt"
+    ],
+    "buy": [
+        "doc_3.txt"
+    ],
+    "directed": [
+        "doc_3.txt"
+    ],
+    "fill": [
+        "doc_3.txt"
+    ],
+    "anagram": [
+        "doc_3.txt"
+    ],
+    "game": [
+        "doc_3.txt"
+    ],
+    "expression": [
+        "doc_3.txt"
+    ],
+    "stolen": [
+        "doc_3.txt"
+    ],
+    "countingsort": [
+        "doc_4.txt"
+    ],
+    "bucketsort": [
+        "doc_4.txt"
+    ],
+    "calculation": [
+        "doc_4.txt"
+    ],
+    "recurrence": [
+        "doc_4.txt"
+    ],
+    "written": [
+        "doc_4.txt"
+    ],
+    "youll": [
+        "doc_4.txt"
+    ],
+    "combined": [
+        "doc_4.txt"
+    ],
+    "grpah": [
+        "doc_4.txt"
+    ],
+    "motive": [
+        "doc_4.txt"
+    ],
+    "mean": [
+        "doc_4.txt"
+    ],
+    "cip": [
+        "doc_4.txt"
+    ],
+    "group": [
+        "doc_4.txt"
+    ],
+    "algrithm": [
+        "doc_4.txt"
+    ],
+    "see": [
+        "doc_4.txt"
+    ],
+    "stepbystep": [
+        "doc_4.txt"
+    ],
+    "primary": [
+        "doc_4.txt",
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "np": [
+        "doc_4.txt"
+    ],
+    "relation": [
+        "doc_4.txt"
+    ],
+    "06": [
+        "doc_4.txt"
+    ],
+    "shellsort": [
+        "doc_4.txt"
+    ],
+    "radixsort": [
+        "doc_4.txt"
+    ],
+    "heapsort": [
+        "doc_4.txt"
+    ],
+    "manner": [
+        "doc_4.txt",
+        "doc_8.txt"
+    ],
+    "decide": [
+        "doc_4.txt"
+    ],
+    "organizing": [
+        "doc_4.txt"
+    ],
+    "device": [
+        "doc_4.txt"
+    ],
+    "instruction": [
+        "doc_4.txt"
+    ],
+    "auxiliary": [
+        "doc_4.txt"
+    ],
+    "performed": [
+        "doc_4.txt"
+    ],
+    "explain": [
+        "doc_4.txt"
+    ],
+    "mst": [
+        "doc_4.txt"
+    ],
+    "welldefined": [
+        "doc_4.txt"
+    ],
+    "requires": [
+        "doc_4.txt",
+        "doc_9.txt"
+    ],
+    "interesting": [
+        "doc_4.txt"
+    ],
+    "come": [
+        "doc_4.txt"
+    ],
+    "advance": [
+        "doc_4.txt",
+        "doc_9.txt"
+    ],
+    "aug": [
+        "doc_4.txt",
+        "doc_9.txt"
+    ],
+    "welcome": [
+        "doc_4.txt"
+    ],
+    "chessboard": [
+        "doc_4.txt"
+    ],
+    "shortest": [
+        "doc_4.txt"
+    ],
+    "particular": [
+        "doc_4.txt"
+    ],
+    "behind": [
+        "doc_4.txt"
+    ],
+    "spanning": [
+        "doc_4.txt"
+    ],
+    "combsort": [
+        "doc_4.txt"
+    ],
+    "refers": [
+        "doc_4.txt",
+        "doc_8.txt"
+    ],
+    "idea": [
+        "doc_4.txt"
+    ],
+    "mcq": [
+        "doc_4.txt"
+    ],
+    "multiplechoice": [
+        "doc_4.txt"
+    ],
+    "minimize": [
+        "doc_4.txt"
+    ],
+    "mcqs": [
+        "doc_4.txt"
+    ],
+    "113k": [
+        "doc_5.txt"
+    ],
+    "prepared": [
+        "doc_5.txt"
+    ],
+    "contains": [
+        "doc_5.txt"
+    ],
+    "360\u00b0": [
+        "doc_5.txt"
+    ],
+    "gfgupdate": [
+        "doc_5.txt"
+    ],
+    "maang": [
+        "doc_5.txt"
+    ],
+    "following": [
+        "doc_5.txt",
+        "doc_9.txt"
+    ],
+    "weighted": [
+        "doc_6.txt"
+    ],
+    "boggle": [
+        "doc_6.txt"
+    ],
+    "emde": [
+        "doc_6.txt"
+    ],
+    "retrieval": [
+        "doc_6.txt"
+    ],
+    "dimensional": [
+        "doc_6.txt"
+    ],
+    "scapegoat": [
+        "doc_6.txt"
+    ],
+    "lazy": [
+        "doc_6.txt"
+    ],
+    "enable": [
+        "doc_6.txt"
+    ],
+    "splay": [
+        "doc_6.txt"
+    ],
+    "construction": [
+        "doc_6.txt"
+    ],
+    "light": [
+        "doc_6.txt"
+    ],
+    "offering": [
+        "doc_6.txt"
+    ],
+    "proto": [
+        "doc_6.txt"
+    ],
+    "go": [
+        "doc_6.txt",
+        "doc_8.txt"
+    ],
+    "heavy": [
+        "doc_6.txt"
+    ],
+    "adjacency": [
+        "doc_6.txt"
+    ],
+    "unionfind": [
+        "doc_6.txt"
+    ],
+    "gomoryhu": [
+        "doc_6.txt"
+    ],
+    "reconstructing": [
+        "doc_6.txt"
+    ],
+    "ukkonen": [
+        "doc_6.txt"
+    ],
+    "sparse": [
+        "doc_6.txt"
+    ],
+    "scape": [
+        "doc_6.txt"
+    ],
+    "goat": [
+        "doc_6.txt"
+    ],
+    "directory": [
+        "doc_6.txt"
+    ],
+    "extension": [
+        "doc_6.txt",
+        "doc_8.txt"
+    ],
+    "bktree": [
+        "doc_6.txt"
+    ],
+    "parent": [
+        "doc_6.txt"
+    ],
+    "dfs": [
+        "doc_6.txt"
+    ],
+    "kdimensional": [
+        "doc_6.txt"
+    ],
+    "minmax": [
+        "doc_6.txt"
+    ],
+    "arrangement": [
+        "doc_6.txt"
+    ],
+    "van": [
+        "doc_6.txt"
+    ],
+    "height": [
+        "doc_6.txt"
+    ],
+    "dns": [
+        "doc_6.txt",
+        "doc_7.txt"
+    ],
+    "sophisticated": [
+        "doc_6.txt"
+    ],
+    "bsts": [
+        "doc_6.txt"
+    ],
+    "acyclic": [
+        "doc_6.txt"
+    ],
+    "specialized": [
+        "doc_6.txt"
+    ],
+    "rmq": [
+        "doc_6.txt"
+    ],
+    "rank": [
+        "doc_6.txt"
+    ],
+    "nary": [
+        "doc_6.txt"
+    ],
+    "treap": [
+        "doc_6.txt"
+    ],
+    "generalized": [
+        "doc_6.txt"
+    ],
+    "sibling": [
+        "doc_6.txt"
+    ],
+    "lce": [
+        "doc_6.txt"
+    ],
+    "lca": [
+        "doc_6.txt"
+    ],
+    "cache": [
+        "doc_6.txt",
+        "doc_8.txt"
+    ],
+    "btree": [
+        "doc_6.txt"
+    ],
+    "doubly": [
+        "doc_6.txt"
+    ],
+    "cartesian": [
+        "doc_6.txt"
+    ],
+    "skip": [
+        "doc_6.txt"
+    ],
+    "boa": [
+        "doc_6.txt"
+    ],
+    "avl": [
+        "doc_6.txt"
+    ],
+    "persistent": [
+        "doc_6.txt"
+    ],
+    "selforganizing": [
+        "doc_6.txt"
+    ],
+    "diameter": [
+        "doc_6.txt"
+    ],
+    "suffix": [
+        "doc_6.txt"
+    ],
+    "unrolled": [
+        "doc_6.txt"
+    ],
+    "disjoint": [
+        "doc_6.txt"
+    ],
+    "propagation": [
+        "doc_6.txt"
+    ],
+    "background": [
+        "doc_6.txt"
+    ],
+    "phone": [
+        "doc_6.txt"
+    ],
+    "compression": [
+        "doc_6.txt"
+    ],
+    "beyond": [
+        "doc_6.txt"
+    ],
+    "\u00e2\u20ac": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "adaptability": [
+        "doc_7.txt"
+    ],
+    "modeling": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "shortening": [
+        "doc_7.txt"
+    ],
+    "diagram": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "distributed": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "tip": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "caching": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "eg": [
+        "doc_7.txt",
+        "doc_9.txt"
+    ],
+    "cheat": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "reducing": [
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "mastering": [
+        "doc_7.txt"
+    ],
+    "dropbox": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "fault": [
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "singleton": [
+        "doc_7.txt",
+        "doc_9.txt"
+    ],
+    "abstract": [
+        "doc_7.txt",
+        "doc_9.txt"
+    ],
+    "builder": [
+        "doc_7.txt"
+    ],
+    "factory": [
+        "doc_7.txt",
+        "doc_9.txt"
+    ],
+    "suited": [
+        "doc_7.txt"
+    ],
+    "state": [
+        "doc_7.txt",
+        "doc_9.txt"
+    ],
+    "designed": [
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "limiting": [
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "whatsapp": [
+        "doc_7.txt"
+    ],
+    "kiss": [
+        "doc_7.txt"
+    ],
+    "throughput": [
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "partitioning": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "backup": [
+        "doc_7.txt"
+    ],
+    "evolve": [
+        "doc_7.txt"
+    ],
+    "objectoriented": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "creational": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "composite": [
+        "doc_7.txt",
+        "doc_9.txt"
+    ],
+    "airline": [
+        "doc_7.txt"
+    ],
+    "t20": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "pubsub": [
+        "doc_7.txt"
+    ],
+    "cdn": [
+        "doc_7.txt"
+    ],
+    "yagni": [
+        "doc_7.txt"
+    ],
+    "serverless": [
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "smallscale": [
+        "doc_7.txt"
+    ],
+    "stateful": [
+        "doc_7.txt"
+    ],
+    "template": [
+        "doc_7.txt"
+    ],
+    "netflix": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "activity": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "networkcdn": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "lowlevel": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "normalization": [
+        "doc_7.txt"
+    ],
+    "india": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "solid": [
+        "doc_7.txt",
+        "doc_9.txt"
+    ],
+    "choose": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "facade": [
+        "doc_7.txt"
+    ],
+    "scalable": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "cr": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "enduser": [
+        "doc_7.txt"
+    ],
+    "designhld": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "cicd": [
+        "doc_7.txt"
+    ],
+    "server": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "scaling": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "livettl": [
+        "doc_7.txt"
+    ],
+    "horizontal": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "architect": [
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "pipeline": [
+        "doc_7.txt"
+    ],
+    "decorator": [
+        "doc_7.txt"
+    ],
+    "problemquestion": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "designing": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "unified": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "cup": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "messenger": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "demand": [
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "\u201c": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "capacity": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "denormalization": [
+        "doc_7.txt"
+    ],
+    "hotstar": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "style": [
+        "doc_7.txt"
+    ],
+    "consensus": [
+        "doc_7.txt"
+    ],
+    "managed": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "uml": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "hurt": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "specifically": [
+        "doc_7.txt"
+    ],
+    "adapter": [
+        "doc_7.txt",
+        "doc_9.txt"
+    ],
+    "win2024": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "transport": [
+        "doc_7.txt"
+    ],
+    "programingoop": [
+        "doc_7.txt"
+    ],
+    "tolerance": [
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "service": [
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "layer": [
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "excelling": [
+        "doc_7.txt"
+    ],
+    "protocol": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "architectural": [
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "parallelism": [
+        "doc_7.txt"
+    ],
+    "tracing": [
+        "doc_7.txt"
+    ],
+    "replication": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "forward": [
+        "doc_7.txt"
+    ],
+    "latency": [
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "designooad": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "cap": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "disaster": [
+        "doc_7.txt"
+    ],
+    "anyone": [
+        "doc_7.txt"
+    ],
+    "enables": [
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "vertical": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "increased": [
+        "doc_7.txt"
+    ],
+    "optimizing": [
+        "doc_7.txt"
+    ],
+    "responsive": [
+        "doc_7.txt"
+    ],
+    "dbms": [
+        "doc_7.txt"
+    ],
+    "containerization": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "communication": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "sharding": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "websockets": [
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "ssl": [
+        "doc_7.txt"
+    ],
+    "creation": [
+        "doc_7.txt",
+        "doc_9.txt"
+    ],
+    "airbnb": [
+        "doc_7.txt"
+    ],
+    "gateway": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "balancer": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "instagram": [
+        "doc_7.txt"
+    ],
+    "observer": [
+        "doc_7.txt",
+        "doc_9.txt"
+    ],
+    "dry": [
+        "doc_7.txt"
+    ],
+    "designlld": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "url": [
+        "doc_7.txt"
+    ],
+    "proxy": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "behavioral": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "recovery": [
+        "doc_7.txt"
+    ],
+    "hld": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "twitter": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "facebook": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "ssdlc": [
+        "doc_7.txt"
+    ],
+    "viewer": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "overview": [
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "modularity": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "eventdriven": [
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "sql": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "developement": [
+        "doc_7.txt"
+    ],
+    "tl": [
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "advantage": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "363": [
+        "doc_7.txt"
+    ],
+    "uber": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "intro": [
+        "doc_7.txt"
+    ],
+    "prototype": [
+        "doc_7.txt"
+    ],
+    "hiring": [
+        "doc_7.txt"
+    ],
+    "consistent": [
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "concurrency": [
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "nosql": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "03": [
+        "doc_7.txt"
+    ],
+    "structural": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "api": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "authorization": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "monolithic": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "redis": [
+        "doc_7.txt"
+    ],
+    "disney": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "microservices": [
+        "doc_7.txt",
+        "doc_8.txt"
+    ],
+    "stateless": [
+        "doc_7.txt"
+    ],
+    "object": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "estimation": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "theorem": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "command": [
+        "doc_7.txt"
+    ],
+    "consistency": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "bookmyshow": [
+        "doc_7.txt",
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "cdnedge": [
+        "doc_8.txt"
+    ],
+    "workflow": [
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "centralized": [
+        "doc_8.txt"
+    ],
+    "matter": [
+        "doc_8.txt"
+    ],
+    "per": [
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "running": [
+        "doc_8.txt"
+    ],
+    "threshold": [
+        "doc_8.txt"
+    ],
+    "basically": [
+        "doc_8.txt"
+    ],
+    "send": [
+        "doc_8.txt"
+    ],
+    "worker": [
+        "doc_8.txt"
+    ],
+    "serversent": [
+        "doc_8.txt"
+    ],
+    "implemented": [
+        "doc_8.txt"
+    ],
+    "bandwidth": [
+        "doc_8.txt"
+    ],
+    "sure": [
+        "doc_8.txt"
+    ],
+    "issue": [
+        "doc_8.txt"
+    ],
+    "lbapi": [
+        "doc_8.txt"
+    ],
+    "tracking": [
+        "doc_8.txt"
+    ],
+    "sqlnosqlobjectstoragesearch": [
+        "doc_8.txt"
+    ],
+    "occurring": [
+        "doc_8.txt"
+    ],
+    "receiving": [
+        "doc_8.txt"
+    ],
+    "everyone": [
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "paging": [
+        "doc_8.txt"
+    ],
+    "known": [
+        "doc_8.txt"
+    ],
+    "consideration": [
+        "doc_8.txt"
+    ],
+    "restricts": [
+        "doc_8.txt"
+    ],
+    "uis": [
+        "doc_8.txt"
+    ],
+    "module": [
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "persist": [
+        "doc_8.txt"
+    ],
+    "blueprint": [
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "involved": [
+        "doc_8.txt"
+    ],
+    "fullduplex": [
+        "doc_8.txt"
+    ],
+    "planned": [
+        "doc_8.txt"
+    ],
+    "developing": [
+        "doc_8.txt"
+    ],
+    "infrastructure": [
+        "doc_8.txt"
+    ],
+    "discus": [
+        "doc_8.txt"
+    ],
+    "put": [
+        "doc_8.txt"
+    ],
+    "intentionally": [
+        "doc_8.txt"
+    ],
+    "scaled": [
+        "doc_8.txt"
+    ],
+    "manager": [
+        "doc_8.txt"
+    ],
+    "componentscharacteristics": [
+        "doc_8.txt"
+    ],
+    "reaching": [
+        "doc_8.txt"
+    ],
+    "depict": [
+        "doc_8.txt"
+    ],
+    "sourcing": [
+        "doc_8.txt"
+    ],
+    "processed": [
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "cqrs": [
+        "doc_8.txt"
+    ],
+    "face": [
+        "doc_8.txt"
+    ],
+    "wait": [
+        "doc_8.txt"
+    ],
+    "general": [
+        "doc_8.txt"
+    ],
+    "dot": [
+        "doc_8.txt"
+    ],
+    "solankimayank": [
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "chat": [
+        "doc_8.txt"
+    ],
+    "websocket": [
+        "doc_8.txt"
+    ],
+    "facilitating": [
+        "doc_8.txt"
+    ],
+    "getting": [
+        "doc_8.txt"
+    ],
+    "sequential": [
+        "doc_8.txt"
+    ],
+    "dfddata": [
+        "doc_8.txt"
+    ],
+    "great": [
+        "doc_8.txt"
+    ],
+    "detail": [
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "hypertext": [
+        "doc_8.txt"
+    ],
+    "roadmaps": [
+        "doc_8.txt"
+    ],
+    "responsibility": [
+        "doc_8.txt"
+    ],
+    "thats": [
+        "doc_8.txt"
+    ],
+    "post": [
+        "doc_8.txt"
+    ],
+    "breaker": [
+        "doc_8.txt"
+    ],
+    "anticipated": [
+        "doc_8.txt"
+    ],
+    "along": [
+        "doc_8.txt"
+    ],
+    "\u2192": [
+        "doc_8.txt"
+    ],
+    "auth": [
+        "doc_8.txt"
+    ],
+    "http": [
+        "doc_8.txt"
+    ],
+    "manageable": [
+        "doc_8.txt"
+    ],
+    "client": [
+        "doc_8.txt"
+    ],
+    "openended": [
+        "doc_8.txt"
+    ],
+    "pagin": [
+        "doc_8.txt"
+    ],
+    "timeframe": [
+        "doc_8.txt"
+    ],
+    "needed": [
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "flowchart": [
+        "doc_8.txt"
+    ],
+    "responds": [
+        "doc_8.txt"
+    ],
+    "internal": [
+        "doc_8.txt"
+    ],
+    "connection": [
+        "doc_8.txt"
+    ],
+    "listed": [
+        "doc_8.txt"
+    ],
+    "preferredover": [
+        "doc_8.txt"
+    ],
+    "period": [
+        "doc_8.txt"
+    ],
+    "availableexamples": [
+        "doc_8.txt"
+    ],
+    "sender": [
+        "doc_8.txt"
+    ],
+    "visually": [
+        "doc_8.txt"
+    ],
+    "entire": [
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "transfer": [
+        "doc_8.txt"
+    ],
+    "streaming": [
+        "doc_8.txt"
+    ],
+    "hosted": [
+        "doc_8.txt"
+    ],
+    "clearing": [
+        "doc_8.txt"
+    ],
+    "representation": [
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "hampered": [
+        "doc_8.txt"
+    ],
+    "predicting": [
+        "doc_8.txt"
+    ],
+    "enabling": [
+        "doc_8.txt"
+    ],
+    "redundancy": [
+        "doc_8.txt"
+    ],
+    "sse": [
+        "doc_8.txt"
+    ],
+    "debug": [
+        "doc_8.txt"
+    ],
+    "description": [
+        "doc_8.txt"
+    ],
+    "request": [
+        "doc_8.txt"
+    ],
+    "restricting": [
+        "doc_8.txt"
+    ],
+    "lesser": [
+        "doc_8.txt"
+    ],
+    "04": [
+        "doc_8.txt"
+    ],
+    "limiter": [
+        "doc_8.txt"
+    ],
+    "peertopeer": [
+        "doc_8.txt"
+    ],
+    "monitoringalerts": [
+        "doc_8.txt"
+    ],
+    "distinct": [
+        "doc_8.txt"
+    ],
+    "becomes": [
+        "doc_8.txt"
+    ],
+    "reply": [
+        "doc_8.txt"
+    ],
+    "monitor": [
+        "doc_8.txt"
+    ],
+    "resiliency": [
+        "doc_8.txt"
+    ],
+    "authlogic": [
+        "doc_8.txt"
+    ],
+    "could": [
+        "doc_8.txt"
+    ],
+    "health": [
+        "doc_8.txt"
+    ],
+    "dfds": [
+        "doc_8.txt"
+    ],
+    "automatically": [
+        "doc_8.txt"
+    ],
+    "oneway": [
+        "doc_8.txt"
+    ],
+    "explaining": [
+        "doc_8.txt"
+    ],
+    "translates": [
+        "doc_8.txt"
+    ],
+    "deployment": [
+        "doc_8.txt"
+    ],
+    "polling": [
+        "doc_8.txt"
+    ],
+    "sending": [
+        "doc_8.txt"
+    ],
+    "future": [
+        "doc_8.txt"
+    ],
+    "offload": [
+        "doc_8.txt"
+    ],
+    "immediately": [
+        "doc_8.txt"
+    ],
+    "deps": [
+        "doc_8.txt"
+    ],
+    "enhancing": [
+        "doc_8.txt"
+    ],
+    "whereas": [
+        "doc_8.txt"
+    ],
+    "gatewayedge": [
+        "doc_8.txt"
+    ],
+    "2024": [
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "recently": [
+        "doc_8.txt"
+    ],
+    "ssltls": [
+        "doc_8.txt"
+    ],
+    "edgegateway": [
+        "doc_8.txt"
+    ],
+    "tweet": [
+        "doc_8.txt"
+    ],
+    "limit": [
+        "doc_8.txt"
+    ],
+    "aid": [
+        "doc_8.txt"
+    ],
+    "seamless": [
+        "doc_8.txt"
+    ],
+    "preventing": [
+        "doc_8.txt"
+    ],
+    "macrolevel": [
+        "doc_8.txt"
+    ],
+    "helping": [
+        "doc_8.txt"
+    ],
+    "network": [
+        "doc_8.txt"
+    ],
+    "seen": [
+        "doc_8.txt"
+    ],
+    "cloudbased": [
+        "doc_8.txt"
+    ],
+    "async": [
+        "doc_8.txt"
+    ],
+    "hardware": [
+        "doc_8.txt"
+    ],
+    "incoming": [
+        "doc_8.txt"
+    ],
+    "represents": [
+        "doc_8.txt"
+    ],
+    "incrementally": [
+        "doc_8.txt"
+    ],
+    "apis": [
+        "doc_8.txt"
+    ],
+    "document": [
+        "doc_8.txt"
+    ],
+    "infographic": [
+        "doc_8.txt"
+    ],
+    "binding": [
+        "doc_8.txt"
+    ],
+    "hence": [
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "included": [
+        "doc_8.txt"
+    ],
+    "circuit": [
+        "doc_8.txt"
+    ],
+    "responsible": [
+        "doc_8.txt"
+    ],
+    "short": [
+        "doc_8.txt"
+    ],
+    "p2p": [
+        "doc_8.txt"
+    ],
+    "technology": [
+        "doc_8.txt"
+    ],
+    "emit": [
+        "doc_8.txt"
+    ],
+    "newsfeeds": [
+        "doc_8.txt"
+    ],
+    "eventssse": [
+        "doc_8.txt"
+    ],
+    "biggest": [
+        "doc_8.txt"
+    ],
+    "serving": [
+        "doc_8.txt"
+    ],
+    "sent": [
+        "doc_8.txt"
+    ],
+    "implementing": [
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "chance": [
+        "doc_8.txt"
+    ],
+    "expected": [
+        "doc_8.txt"
+    ],
+    "helpful": [
+        "doc_8.txt"
+    ],
+    "fan": [
+        "doc_8.txt"
+    ],
+    "gatewayservices": [
+        "doc_8.txt"
+    ],
+    "writes": [
+        "doc_8.txt"
+    ],
+    "aligned": [
+        "doc_8.txt"
+    ],
+    "phase": [
+        "doc_8.txt"
+    ],
+    "cloud": [
+        "doc_8.txt"
+    ],
+    "encryption": [
+        "doc_8.txt"
+    ],
+    "html": [
+        "doc_8.txt"
+    ],
+    "hot": [
+        "doc_8.txt"
+    ],
+    "emailswebhooksreindexheavy": [
+        "doc_8.txt"
+    ],
+    "nov": [
+        "doc_8.txt"
+    ],
+    "purposely": [
+        "doc_8.txt"
+    ],
+    "interaction": [
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "consists": [
+        "doc_8.txt"
+    ],
+    "event": [
+        "doc_8.txt"
+    ],
+    "logging": [
+        "doc_8.txt"
+    ],
+    "movement": [
+        "doc_8.txt"
+    ],
+    "providing": [
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "adequate": [
+        "doc_8.txt"
+    ],
+    "ddos": [
+        "doc_8.txt"
+    ],
+    "route": [
+        "doc_8.txt"
+    ],
+    "shown": [
+        "doc_8.txt"
+    ],
+    "observability": [
+        "doc_8.txt"
+    ],
+    "bounded": [
+        "doc_8.txt"
+    ],
+    "sends": [
+        "doc_8.txt"
+    ],
+    "hit": [
+        "doc_8.txt"
+    ],
+    "dealing": [
+        "doc_8.txt"
+    ],
+    "framework": [
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "layman": [
+        "doc_8.txt"
+    ],
+    "contributes": [
+        "doc_8.txt"
+    ],
+    "operational": [
+        "doc_8.txt"
+    ],
+    "influencers": [
+        "doc_8.txt"
+    ],
+    "representing": [
+        "doc_8.txt"
+    ],
+    "consist": [
+        "doc_8.txt"
+    ],
+    "workload": [
+        "doc_8.txt"
+    ],
+    "considering": [
+        "doc_8.txt",
+        "doc_9.txt"
+    ],
+    "necessary": [
+        "doc_8.txt"
+    ],
+    "ultimately": [
+        "doc_8.txt"
+    ],
+    "reached": [
+        "doc_8.txt"
+    ],
+    "human": [
+        "doc_8.txt"
+    ],
+    "arise": [
+        "doc_8.txt"
+    ],
+    "typical": [
+        "doc_8.txt"
+    ],
+    "clientserver": [
+        "doc_8.txt"
+    ],
+    "book": [
+        "doc_9.txt"
+    ],
+    "mobile": [
+        "doc_9.txt"
+    ],
+    "openclosed": [
+        "doc_9.txt"
+    ],
+    "affecting": [
+        "doc_9.txt"
+    ],
+    "rule": [
+        "doc_9.txt"
+    ],
+    "strict": [
+        "doc_9.txt"
+    ],
+    "actionable": [
+        "doc_9.txt"
+    ],
+    "bundling": [
+        "doc_9.txt"
+    ],
+    "oriented": [
+        "doc_9.txt"
+    ],
+    "clean": [
+        "doc_9.txt"
+    ],
+    "trying": [
+        "doc_9.txt"
+    ],
+    "isp": [
+        "doc_9.txt"
+    ],
+    "organized": [
+        "doc_9.txt"
+    ],
+    "concerned": [
+        "doc_9.txt"
+    ],
+    "proven": [
+        "doc_9.txt"
+    ],
+    "reusability": [
+        "doc_9.txt"
+    ],
+    "plan": [
+        "doc_9.txt"
+    ],
+    "principlesrules": [
+        "doc_9.txt"
+    ],
+    "microservice": [
+        "doc_9.txt"
+    ],
+    "singleresponsibility": [
+        "doc_9.txt"
+    ],
+    "improved": [
+        "doc_9.txt"
+    ],
+    "polymorphism": [
+        "doc_9.txt"
+    ],
+    "behave": [
+        "doc_9.txt"
+    ],
+    "simplifying": [
+        "doc_9.txt"
+    ],
+    "visual": [
+        "doc_9.txt"
+    ],
+    "contain": [
+        "doc_9.txt"
+    ],
+    "liskov": [
+        "doc_9.txt"
+    ],
+    "adhering": [
+        "doc_9.txt"
+    ],
+    "integrate": [
+        "doc_9.txt"
+    ],
+    "try": [
+        "doc_9.txt"
+    ],
+    "vending": [
+        "doc_9.txt"
+    ],
+    "wellstructured": [
+        "doc_9.txt"
+    ],
+    "mind": [
+        "doc_9.txt"
+    ],
+    "followed": [
+        "doc_9.txt"
+    ],
+    "mechanism": [
+        "doc_9.txt"
+    ],
+    "grip": [
+        "doc_9.txt"
+    ],
+    "association": [
+        "doc_9.txt"
+    ],
+    "deal": [
+        "doc_9.txt"
+    ],
+    "clearly": [
+        "doc_9.txt"
+    ],
+    "structured": [
+        "doc_9.txt"
+    ],
+    "cleaner": [
+        "doc_9.txt"
+    ],
+    "dip": [
+        "doc_9.txt"
+    ],
+    "encountered": [
+        "doc_9.txt"
+    ],
+    "communicate": [
+        "doc_9.txt"
+    ],
+    "strike": [
+        "doc_9.txt"
+    ],
+    "prone": [
+        "doc_9.txt"
+    ],
+    "earlier": [
+        "doc_9.txt"
+    ],
+    "others": [
+        "doc_9.txt"
+    ],
+    "inherit": [
+        "doc_9.txt"
+    ],
+    "transforming": [
+        "doc_9.txt"
+    ],
+    "small": [
+        "doc_9.txt"
+    ],
+    "elevator": [
+        "doc_9.txt"
+    ],
+    "ome": [
+        "doc_9.txt"
+    ],
+    "inheritance": [
+        "doc_9.txt"
+    ],
+    "determining": [
+        "doc_9.txt"
+    ],
+    "hiding": [
+        "doc_9.txt"
+    ],
+    "transition": [
+        "doc_9.txt"
+    ],
+    "capturing": [
+        "doc_9.txt"
+    ],
+    "ocp": [
+        "doc_9.txt"
+    ],
+    "substitution": [
+        "doc_9.txt"
+    ],
+    "oop": [
+        "doc_9.txt"
+    ],
+    "principlelsp": [
+        "doc_9.txt"
+    ],
+    "made": [
+        "doc_9.txt"
+    ],
+    "flexibility": [
+        "doc_9.txt"
+    ],
+    "identifying": [
+        "doc_9.txt"
+    ],
+    "carried": [
+        "doc_9.txt"
+    ],
+    "abstraction": [
+        "doc_9.txt"
+    ],
+    "study": [
+        "doc_9.txt"
+    ],
+    "objectworld": [
+        "doc_9.txt"
+    ],
+    "independent": [
+        "doc_9.txt"
+    ],
+    "significantlys": [
+        "doc_9.txt"
+    ],
+    "existing": [
+        "doc_9.txt"
+    ],
+    "srp": [
+        "doc_9.txt"
+    ],
+    "adopt": [
+        "doc_9.txt"
+    ],
+    "tictactoe": [
+        "doc_9.txt"
+    ],
+    "broader": [
+        "doc_9.txt"
+    ],
+    "serve": [
+        "doc_9.txt"
+    ],
+    "deep": [
+        "doc_9.txt"
+    ],
+    "encapsulation": [
+        "doc_9.txt"
+    ],
+    "address": [
+        "doc_9.txt"
+    ],
+    "promote": [
+        "doc_9.txt"
+    ],
+    "showing": [
+        "doc_9.txt"
+    ],
+    "strictly": [
+        "doc_9.txt"
+    ],
+    "analyzing": [
+        "doc_9.txt"
+    ],
+    "modeled": [
+        "doc_9.txt"
+    ],
+    "segregation": [
+        "doc_9.txt"
+    ],
+    "oops": [
+        "doc_9.txt"
+    ],
+    "appropriate": [
+        "doc_9.txt"
+    ],
+    "modelling": [
+        "doc_9.txt"
+    ],
+    "adding": [
+        "doc_9.txt"
+    ]
+}
